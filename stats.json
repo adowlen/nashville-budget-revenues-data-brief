@@ -1,0 +1,5837 @@
+{
+ "dataset": "Metro Budget to Actual Revenues (FY2010 - Present) view (Metro_Budget_to_Actual_Revenues_(FY2010_-_Present)_view, ArcGIS FeatureServer layer 0), Metropolitan Government of Nashville and Davidson County",
+ "snapshot_date": "2026-11-29",
+ "rows": 985,
+ "server_count": 985,
+ "unit": "one row = one revenue line (Fund / Department / Business Unit / Object Account combination) carrying paired budgeted and actual revenue columns for each fiscal year FY2010-FY2025",
+ "date_range": "Fiscal years 2010 through 2025 (16 fiscal years), as recorded in the view pulled 2026-11-29",
+ "sign_convention": "Revenue amounts are recorded predominantly as negative numbers in the source (accounting convention). All figures here use absolute magnitudes: variance = actual_mag - budgeted_mag; variance_pct = 100 * variance / budgeted_mag. Positive variance means actual revenue exceeded the budgeted figure.",
+ "comparable_rule": "A line-year is comparable when budgeted is recorded, |budgeted| > 0, and actual is recorded. Non-comparable line-years (no recorded budget, zero budget, or no recorded actual) are excluded from every variance numerator and denominator and counted in the audit.",
+ "total_all_years_comparable": {
+  "budgeted_usd": 35783548802.0,
+  "actual_usd": 36006017723.729996,
+  "variance_usd": 222468921.72999573,
+  "variance_pct": 0.62,
+  "comparable_line_years": 6337
+ },
+ "by_year": {
+  "2010": {
+   "budgeted_usd": 1736383302.0,
+   "actual_usd": 1736383302.74,
+   "variance_usd": 0.7400000095367432,
+   "variance_pct": 0.0,
+   "comparable_line_years": 519,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 519
+  },
+  "2011": {
+   "budgeted_usd": 1585618200.0,
+   "actual_usd": 1582166873.4099998,
+   "variance_usd": -3451326.5900001526,
+   "variance_pct": -0.22,
+   "comparable_line_years": 425,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 425
+  },
+  "2012": {
+   "budgeted_usd": 1630228700.0,
+   "actual_usd": 1643125113.7799997,
+   "variance_usd": 12896413.779999733,
+   "variance_pct": 0.79,
+   "comparable_line_years": 397,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 397
+  },
+  "2013": {
+   "budgeted_usd": 1745311900.0,
+   "actual_usd": 1763825034.38,
+   "variance_usd": 18513134.380000114,
+   "variance_pct": 1.06,
+   "comparable_line_years": 401,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 401
+  },
+  "2014": {
+   "budgeted_usd": 1779534700.0,
+   "actual_usd": 1804842527.0,
+   "variance_usd": 25307827.0,
+   "variance_pct": 1.42,
+   "comparable_line_years": 394,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 394
+  },
+  "2015": {
+   "budgeted_usd": 1867386300.0,
+   "actual_usd": 1901505502.38,
+   "variance_usd": 34119202.380000114,
+   "variance_pct": 1.83,
+   "comparable_line_years": 385,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 385
+  },
+  "2016": {
+   "budgeted_usd": 1918589600.0,
+   "actual_usd": 1965702075.79,
+   "variance_usd": 47112475.78999996,
+   "variance_pct": 2.46,
+   "comparable_line_years": 383,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 383
+  },
+  "2017": {
+   "budgeted_usd": 2046209500.0,
+   "actual_usd": 2048217657.2200003,
+   "variance_usd": 2008157.220000267,
+   "variance_pct": 0.1,
+   "comparable_line_years": 382,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 382
+  },
+  "2018": {
+   "budgeted_usd": 2188574600.0,
+   "actual_usd": 2140752390.4600003,
+   "variance_usd": -47822209.53999972,
+   "variance_pct": -2.19,
+   "comparable_line_years": 376,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 376
+  },
+  "2019": {
+   "budgeted_usd": 2262654300.0,
+   "actual_usd": 2276599788.7799997,
+   "variance_usd": 13945488.779999733,
+   "variance_pct": 0.62,
+   "comparable_line_years": 411,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 411
+  },
+  "2020": {
+   "budgeted_usd": 2362533500.0,
+   "actual_usd": 2268970475.63,
+   "variance_usd": -93563024.36999989,
+   "variance_pct": -3.96,
+   "comparable_line_years": 412,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 412
+  },
+  "2021": {
+   "budgeted_usd": 2489832100.0,
+   "actual_usd": 2696702944.81,
+   "variance_usd": 206870844.80999994,
+   "variance_pct": 8.31,
+   "comparable_line_years": 407,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 407
+  },
+  "2022": {
+   "budgeted_usd": 2653788100.0,
+   "actual_usd": 2942048971.01,
+   "variance_usd": 288260871.0100002,
+   "variance_pct": 10.86,
+   "comparable_line_years": 361,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 361
+  },
+  "2023": {
+   "budgeted_usd": 2953600900.0,
+   "actual_usd": 3110889635.9300003,
+   "variance_usd": 157288735.9300003,
+   "variance_pct": 5.33,
+   "comparable_line_years": 356,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 356
+  },
+  "2024": {
+   "budgeted_usd": 3293193500.0,
+   "actual_usd": 2933187057.44,
+   "variance_usd": -360006442.55999994,
+   "variance_pct": -10.93,
+   "comparable_line_years": 361,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 361
+  },
+  "2025": {
+   "budgeted_usd": 3270109600.0,
+   "actual_usd": 3191098372.97,
+   "variance_usd": -79011227.03000021,
+   "variance_pct": -2.42,
+   "comparable_line_years": 367,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 367
+  }
+ },
+ "line_year_distribution": {
+  "line_years": 6337,
+  "share_within_5pct": 24.96,
+  "share_within_10pct": 34.18,
+  "share_over_25pct_off": 48.35,
+  "median_abs_var_pct": 23.29,
+  "share_over": 45.02,
+  "share_under": 49.17,
+  "share_exact": 5.81
+ },
+ "recent_years": {
+  "FY2024": {
+   "budgeted_usd": 3293193500.0,
+   "actual_usd": 2933187057.44,
+   "variance_usd": -360006442.55999994,
+   "variance_pct": -10.93,
+   "comparable_line_years": 361,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 361
+  },
+  "FY2025": {
+   "budgeted_usd": 3270109600.0,
+   "actual_usd": 3191098372.97,
+   "variance_usd": -79011227.03000021,
+   "variance_pct": -2.42,
+   "comparable_line_years": 367,
+   "lines_in_file": 985,
+   "lines_with_recorded_budget": 367
+  },
+  "combined_2024_2025": {
+   "budgeted_usd": 6563303100.0,
+   "actual_usd": 6124285430.41,
+   "variance_usd": -439017669.59000015,
+   "variance_pct": -6.69,
+   "comparable_line_years": 728
+  }
+ },
+ "by_fund_all_years": {
+  "GSD General": {
+   "budgeted_usd": 15280083879.0,
+   "actual_usd": 15664256096.78,
+   "variance_usd": 384172217.7800007,
+   "variance_pct": 2.51,
+   "comparable_line_years": 4537,
+   "years_present": 16
+  },
+  "MNPS General Purpose": {
+   "budgeted_usd": 13931192198.0,
+   "actual_usd": 13812463304.900002,
+   "variance_usd": -118728893.09999847,
+   "variance_pct": -0.85,
+   "comparable_line_years": 597,
+   "years_present": 16
+  },
+  "GSD Debt Service": {
+   "budgeted_usd": 2786479294.0,
+   "actual_usd": 2701330963.91,
+   "variance_usd": -85148330.09000015,
+   "variance_pct": -3.06,
+   "comparable_line_years": 331,
+   "years_present": 16
+  },
+  "MNPS Debt Service": {
+   "budgeted_usd": 1455712000.0,
+   "actual_usd": 1496853512.4699998,
+   "variance_usd": 41141512.46999979,
+   "variance_pct": 2.83,
+   "comparable_line_years": 234,
+   "years_present": 16
+  },
+  "USD General": {
+   "budgeted_usd": 2018639057.0,
+   "actual_usd": 2021110642.38,
+   "variance_usd": 2471585.3800001144,
+   "variance_pct": 0.12,
+   "comparable_line_years": 422,
+   "years_present": 16
+  },
+  "USD Debt Service": {
+   "budgeted_usd": 311442374.0,
+   "actual_usd": 310003203.28999996,
+   "variance_usd": -1439170.7100000381,
+   "variance_pct": -0.46,
+   "comparable_line_years": 216,
+   "years_present": 16
+  }
+ },
+ "by_fund_recent_2024_2025": {
+  "MNPS General Purpose": {
+   "budgeted_usd": 2456051700.0,
+   "actual_usd": 2089064054.1299999,
+   "variance_usd": -366987645.8700001,
+   "variance_pct": -14.94,
+   "comparable_line_years": 65,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "GSD General": {
+   "budgeted_usd": 2867464300.0,
+   "actual_usd": 2815936523.71,
+   "variance_usd": -51527776.28999996,
+   "variance_pct": -1.8,
+   "comparable_line_years": 530,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "USD General": {
+   "budgeted_usd": 369879900.0,
+   "actual_usd": 353857262.67,
+   "variance_usd": -16022637.329999983,
+   "variance_pct": -4.33,
+   "comparable_line_years": 43,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "MNPS Debt Service": {
+   "budgeted_usd": 259509200.0,
+   "actual_usd": 252493688.76999998,
+   "variance_usd": -7015511.230000019,
+   "variance_pct": -2.7,
+   "comparable_line_years": 28,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "GSD Debt Service": {
+   "budgeted_usd": 572686500.0,
+   "actual_usd": 575302397.14,
+   "variance_usd": 2615897.1399999857,
+   "variance_pct": 0.46,
+   "comparable_line_years": 38,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "USD Debt Service": {
+   "budgeted_usd": 37711500.0,
+   "actual_usd": 37631503.99,
+   "variance_usd": -79996.00999999791,
+   "variance_pct": -0.21,
+   "comparable_line_years": 24,
+   "years_present": 2,
+   "small_group_flag": true
+  }
+ },
+ "by_department_recent_2024_2025": {
+  "MNPS": {
+   "budgeted_usd": 2715560900.0,
+   "actual_usd": 2341557742.8999996,
+   "variance_usd": -374003157.1000004,
+   "variance_pct": -13.77,
+   "comparable_line_years": 93,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "Administrative": {
+   "budgeted_usd": 2929871700.0,
+   "actual_usd": 2843906420.6000004,
+   "variance_usd": -85965279.39999962,
+   "variance_pct": -2.93,
+   "comparable_line_years": 130,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "Sheriff": {
+   "budgeted_usd": 42930000.0,
+   "actual_usd": 55243819.599999994,
+   "variance_usd": 12313819.599999994,
+   "variance_pct": 28.68,
+   "comparable_line_years": 16,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Fire": {
+   "budgeted_usd": 53192900.0,
+   "actual_usd": 65261425.09,
+   "variance_usd": 12068525.090000004,
+   "variance_pct": 22.69,
+   "comparable_line_years": 35,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "Codes Administration": {
+   "budgeted_usd": 65691700.0,
+   "actual_usd": 57286863.33,
+   "variance_usd": -8404836.670000002,
+   "variance_pct": -12.79,
+   "comparable_line_years": 25,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Register of Deeds": {
+   "budgeted_usd": 8000000.0,
+   "actual_usd": 3357079.9800000004,
+   "variance_usd": -4642920.02,
+   "variance_pct": -58.04,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "County Clerk": {
+   "budgeted_usd": 22000200.0,
+   "actual_usd": 25539032.79,
+   "variance_usd": 3538832.789999999,
+   "variance_pct": 16.09,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Parks": {
+   "budgeted_usd": 31565500.0,
+   "actual_usd": 35041678.120000005,
+   "variance_usd": 3476178.120000005,
+   "variance_pct": 11.01,
+   "comparable_line_years": 77,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "Debt Service": {
+   "budgeted_usd": 610398000.0,
+   "actual_usd": 612933901.13,
+   "variance_usd": 2535901.129999995,
+   "variance_pct": 0.42,
+   "comparable_line_years": 62,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "Nashville Department of Transportation": {
+   "budgeted_usd": 16971200.0,
+   "actual_usd": 14736402.379999999,
+   "variance_usd": -2234797.620000001,
+   "variance_pct": -13.17,
+   "comparable_line_years": 55,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "Planning Commission": {
+   "budgeted_usd": 6500000.0,
+   "actual_usd": 4778585.0,
+   "variance_usd": -1721415.0,
+   "variance_pct": -26.48,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Health": {
+   "budgeted_usd": 8095700.0,
+   "actual_usd": 9432358.11,
+   "variance_usd": 1336658.1099999994,
+   "variance_pct": 16.51,
+   "comparable_line_years": 48,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "Circuit Court Clerk": {
+   "budgeted_usd": 5706500.0,
+   "actual_usd": 6845305.49,
+   "variance_usd": 1138805.4900000002,
+   "variance_pct": 19.96,
+   "comparable_line_years": 24,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Clerk and Master - Chancery": {
+   "budgeted_usd": 4154200.0,
+   "actual_usd": 5196151.1899999995,
+   "variance_usd": 1041951.1899999995,
+   "variance_pct": 25.08,
+   "comparable_line_years": 8,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "General Sessions Court": {
+   "budgeted_usd": 1365000.0,
+   "actual_usd": 1914064.82,
+   "variance_usd": 549064.8200000001,
+   "variance_pct": 40.22,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Beer Board": {
+   "budgeted_usd": 1247300.0,
+   "actual_usd": 1032767.21,
+   "variance_usd": -214532.79000000004,
+   "variance_pct": -17.2,
+   "comparable_line_years": 15,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "District Attorney": {
+   "budgeted_usd": 1037200.0,
+   "actual_usd": 1246967.37,
+   "variance_usd": 209767.3700000001,
+   "variance_pct": 20.22,
+   "comparable_line_years": 6,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Juvenile Court Clerk": {
+   "budgeted_usd": 732700.0,
+   "actual_usd": 588401.47,
+   "variance_usd": -144298.53000000003,
+   "variance_pct": -19.69,
+   "comparable_line_years": 6,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Law": {
+   "budgeted_usd": 5159800.0,
+   "actual_usd": 5022103.01,
+   "variance_usd": -137696.99000000022,
+   "variance_pct": -2.67,
+   "comparable_line_years": 18,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Criminal Court Clerk": {
+   "budgeted_usd": 4428700.0,
+   "actual_usd": 4565345.67,
+   "variance_usd": 136645.66999999993,
+   "variance_pct": 3.09,
+   "comparable_line_years": 34,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "Public Defender": {
+   "budgeted_usd": 5520600.0,
+   "actual_usd": 5633800.0,
+   "variance_usd": 113200.0,
+   "variance_pct": 2.05,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "General Services": {
+   "budgeted_usd": 2154300.0,
+   "actual_usd": 2047501.49,
+   "variance_usd": -106798.51000000001,
+   "variance_pct": -4.96,
+   "comparable_line_years": 8,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Department of Emergency Communications": {
+   "budgeted_usd": 1404000.0,
+   "actual_usd": 1459719.0099999998,
+   "variance_usd": 55719.00999999978,
+   "variance_pct": 3.97,
+   "comparable_line_years": 3,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Police": {
+   "budgeted_usd": 18137100.0,
+   "actual_usd": 18164173.450000003,
+   "variance_usd": 27073.45000000298,
+   "variance_pct": 0.15,
+   "comparable_line_years": 18,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Metropolitan Clerk": {
+   "budgeted_usd": 53900.0,
+   "actual_usd": 68941.0,
+   "variance_usd": 15041.0,
+   "variance_pct": 27.91,
+   "comparable_line_years": 7,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Public Library": {
+   "budgeted_usd": 250000.0,
+   "actual_usd": 261466.24,
+   "variance_usd": 11466.23999999999,
+   "variance_pct": 4.59,
+   "comparable_line_years": 8,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Election Commission": {
+   "budgeted_usd": 1121100.0,
+   "actual_usd": 1115149.39,
+   "variance_usd": -5950.610000000102,
+   "variance_pct": -0.53,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "State Trial Courts": {
+   "budgeted_usd": 23000.0,
+   "actual_usd": 19672.32,
+   "variance_usd": -3327.6800000000003,
+   "variance_pct": -14.47,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Assessor of Property": {
+   "budgeted_usd": 29900.0,
+   "actual_usd": 28592.25,
+   "variance_usd": -1307.75,
+   "variance_pct": -4.37,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  }
+ },
+ "by_account_recent_2024_2025": {
+  "TN MNPS Basic Educ. Program": {
+   "budgeted_usd": 280000000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -280000000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Real Prop-current": {
+   "budgeted_usd": 2948355000.0,
+   "actual_usd": 2874300618.67,
+   "variance_usd": -74054381.32999992,
+   "variance_pct": -2.51,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Local Option Sales Tax": {
+   "budgeted_usd": 1451990600.0,
+   "actual_usd": 1394755316.3600001,
+   "variance_usd": -57235283.63999987,
+   "variance_pct": -3.94,
+   "comparable_line_years": 7,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Real-Collectn-pre": {
+   "budgeted_usd": 39048000.0,
+   "actual_usd": 20189679.229999997,
+   "variance_usd": -18858320.770000003,
+   "variance_pct": -48.3,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Personal Prop-current": {
+   "budgeted_usd": 101104700.0,
+   "actual_usd": 87635448.03,
+   "variance_usd": -13469251.969999999,
+   "variance_pct": -13.32,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Jail Inmate Reimbursment": {
+   "budgeted_usd": 35100000.0,
+   "actual_usd": 48557207.81999999,
+   "variance_usd": 13457207.819999993,
+   "variance_pct": 38.34,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "TN Cost Reimbursement": {
+   "budgeted_usd": 20733800.0,
+   "actual_usd": 12100933.280000001,
+   "variance_usd": -8632866.719999999,
+   "variance_pct": -41.64,
+   "comparable_line_years": 37,
+   "years_present": 2,
+   "small_group_flag": false
+  },
+  "In Lieu-current": {
+   "budgeted_usd": 174387600.0,
+   "actual_usd": 180817039.45,
+   "variance_usd": 6429439.449999988,
+   "variance_pct": 3.69,
+   "comparable_line_years": 6,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Business Tax": {
+   "budgeted_usd": 126686700.0,
+   "actual_usd": 132734874.01,
+   "variance_usd": 6048174.010000005,
+   "variance_pct": 4.77,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Building Permit": {
+   "budgeted_usd": 36000000.0,
+   "actual_usd": 30094226.869999997,
+   "variance_usd": -5905773.130000003,
+   "variance_pct": -16.4,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "DTCH-Medicare thru OtherPassT": {
+   "budgeted_usd": 15847400.0,
+   "actual_usd": 21251679.9,
+   "variance_usd": 5404279.8999999985,
+   "variance_pct": 34.1,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "DTCH-Emergency Ambulance": {
+   "budgeted_usd": 22216900.0,
+   "actual_usd": 27535357.82,
+   "variance_usd": 5318457.82,
+   "variance_pct": 23.94,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Transfer Operational": {
+   "budgeted_usd": 95035500.0,
+   "actual_usd": 100096265.75999999,
+   "variance_usd": 5060765.75999999,
+   "variance_pct": 5.33,
+   "comparable_line_years": 22,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Wholesale Beer Tax": {
+   "budgeted_usd": 42506700.0,
+   "actual_usd": 37997971.94,
+   "variance_usd": -4508728.060000002,
+   "variance_pct": -10.61,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Franchises-Cable TV": {
+   "budgeted_usd": 14042600.0,
+   "actual_usd": 9663457.809999999,
+   "variance_usd": -4379142.190000001,
+   "variance_pct": -31.18,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "AlcBev Gross Rcpt Tax": {
+   "budgeted_usd": 122896200.0,
+   "actual_usd": 119407966.35999998,
+   "variance_usd": -3488233.6400000155,
+   "variance_pct": -2.84,
+   "comparable_line_years": 8,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Real Property-C&M-prior": {
+   "budgeted_usd": 630100.0,
+   "actual_usd": 3520241.21,
+   "variance_usd": 2890141.21,
+   "variance_pct": 458.68,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Public Utility-current": {
+   "budgeted_usd": 52848400.0,
+   "actual_usd": 50111548.45,
+   "variance_usd": -2736851.549999997,
+   "variance_pct": -5.18,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Transfer MNPS Indirect": {
+   "budgeted_usd": 6800000.0,
+   "actual_usd": 4261288.16,
+   "variance_usd": -2538711.84,
+   "variance_pct": -37.33,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Transfer Hotel Occupancy": {
+   "budgeted_usd": 39766500.0,
+   "actual_usd": 37345006.47,
+   "variance_usd": -2421493.530000001,
+   "variance_pct": -6.09,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "TN Sales Tax Levy": {
+   "budgeted_usd": 129795800.0,
+   "actual_usd": 127375843.08000001,
+   "variance_usd": -2419956.919999987,
+   "variance_pct": -1.86,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Excavation Permit": {
+   "budgeted_usd": 8000000.0,
+   "actual_usd": 5606328.62,
+   "variance_usd": -2393671.38,
+   "variance_pct": -29.92,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "MNPS TISA": {
+   "budgeted_usd": 280000000.0,
+   "actual_usd": 277739472.26,
+   "variance_usd": -2260527.7400000095,
+   "variance_pct": -0.81,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "TN MNPS Excess Cost": {
+   "budgeted_usd": 2200000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -2200000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Transfer Self Fund Debt": {
+   "budgeted_usd": 16831000.0,
+   "actual_usd": 18790800.0,
+   "variance_usd": 1959800.0,
+   "variance_pct": 11.64,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "US Marshall Reimbursement": {
+   "budgeted_usd": 3132000.0,
+   "actual_usd": 1231414.99,
+   "variance_usd": -1900585.01,
+   "variance_pct": -60.68,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Zone Change": {
+   "budgeted_usd": 4875700.0,
+   "actual_usd": 2979740.0,
+   "variance_usd": -1895960.0,
+   "variance_pct": -38.89,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Intrest/Penalty-Collections": {
+   "budgeted_usd": 4401300.0,
+   "actual_usd": 6269865.3100000005,
+   "variance_usd": 1868565.3100000005,
+   "variance_pct": 42.45,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "TN Excise Tax Allocation": {
+   "budgeted_usd": 44452500.0,
+   "actual_usd": 42628904.64,
+   "variance_usd": -1823595.3599999994,
+   "variance_pct": -4.1,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Wholesale Liquor Tax": {
+   "budgeted_usd": 19163000.0,
+   "actual_usd": 17671571.05,
+   "variance_usd": -1491428.9499999993,
+   "variance_pct": -7.78,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Rent": {
+   "budgeted_usd": 6802000.0,
+   "actual_usd": 5362218.4399999995,
+   "variance_usd": -1439781.5600000005,
+   "variance_pct": -21.17,
+   "comparable_line_years": 6,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Admissions": {
+   "budgeted_usd": 10880000.0,
+   "actual_usd": 12308707.260000002,
+   "variance_usd": 1428707.2600000016,
+   "variance_pct": 13.13,
+   "comparable_line_years": 10,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "State Inspection": {
+   "budgeted_usd": 3148100.0,
+   "actual_usd": 4513100.62,
+   "variance_usd": 1365000.62,
+   "variance_pct": 43.36,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Intrest/Penalty-C&M": {
+   "budgeted_usd": 2600100.0,
+   "actual_usd": 3882405.82,
+   "variance_usd": 1282305.8199999998,
+   "variance_pct": 49.32,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "EMS-Medicaid Supplemental Prgm": {
+   "budgeted_usd": 3003100.0,
+   "actual_usd": 4255538.76,
+   "variance_usd": 1252438.7599999998,
+   "variance_pct": 41.7,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Prsnlty-Cllctn-pre": {
+   "budgeted_usd": 612900.0,
+   "actual_usd": 1833073.63,
+   "variance_usd": 1220173.63,
+   "variance_pct": 199.08,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Elctd Officls-Comm & Fees": {
+   "budgeted_usd": 30000000.0,
+   "actual_usd": 28896112.77,
+   "variance_usd": -1103887.2300000004,
+   "variance_pct": -3.68,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Court Clerks-Comm & Fees": {
+   "budgeted_usd": 5947200.0,
+   "actual_usd": 7025055.510000001,
+   "variance_usd": 1077855.5100000007,
+   "variance_pct": 18.12,
+   "comparable_line_years": 8,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Gain(Loss) Real Property": {
+   "budgeted_usd": 3000000.0,
+   "actual_usd": 3972365.7,
+   "variance_usd": 972365.7000000002,
+   "variance_pct": 32.41,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "MNPS Miscellaneous": {
+   "budgeted_usd": 3400000.0,
+   "actual_usd": 2457800.0199999996,
+   "variance_usd": -942199.9800000004,
+   "variance_pct": -27.71,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Alarm Device Permit": {
+   "budgeted_usd": 1774400.0,
+   "actual_usd": 884697.5,
+   "variance_usd": -889702.5,
+   "variance_pct": -50.14,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Motor Vehicle License": {
+   "budgeted_usd": 57322300.0,
+   "actual_usd": 58202652.9,
+   "variance_usd": 880352.8999999985,
+   "variance_pct": 1.54,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "DTCH-Medicaid/TNCare thruOther": {
+   "budgeted_usd": 2750800.0,
+   "actual_usd": 3586658.8099999996,
+   "variance_usd": 835858.8099999996,
+   "variance_pct": 30.39,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Prsnlty - C&M Tax Lit precee": {
+   "budgeted_usd": 2125000.0,
+   "actual_usd": 1293885.4300000002,
+   "variance_usd": -831114.5699999998,
+   "variance_pct": -39.11,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Staff Services": {
+   "budgeted_usd": 1148500.0,
+   "actual_usd": 1967199.61,
+   "variance_usd": 818699.6100000001,
+   "variance_pct": 71.28,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Plans Examination": {
+   "budgeted_usd": 4779500.0,
+   "actual_usd": 3979379.34,
+   "variance_usd": -800120.6600000001,
+   "variance_pct": -16.74,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Gas Code Permit": {
+   "budgeted_usd": 5828900.0,
+   "actual_usd": 5112948.449999999,
+   "variance_usd": -715951.5500000007,
+   "variance_pct": -12.28,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Temp Street Close Permit": {
+   "budgeted_usd": 7300000.0,
+   "actual_usd": 6595409.57,
+   "variance_usd": -704590.4299999997,
+   "variance_pct": -9.65,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Transfer Debt Service": {
+   "budgeted_usd": 3159800.0,
+   "actual_usd": 3851241.0,
+   "variance_usd": 691441.0,
+   "variance_pct": 21.88,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Transfer HOT Short-term Rental": {
+   "budgeted_usd": 8562800.0,
+   "actual_usd": 7882223.0,
+   "variance_usd": -680577.0,
+   "variance_pct": -7.95,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "LOCAP Reimbursement": {
+   "budgeted_usd": 23258100.0,
+   "actual_usd": 22609479.15,
+   "variance_usd": -648620.8500000015,
+   "variance_pct": -2.79,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Cost Reimbursement": {
+   "budgeted_usd": 1191300.0,
+   "actual_usd": 1808626.92,
+   "variance_usd": 617326.9199999999,
+   "variance_pct": 51.82,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Short-term Rental Permit": {
+   "budgeted_usd": 4077300.0,
+   "actual_usd": 4677320.88,
+   "variance_usd": 600020.8799999999,
+   "variance_pct": 14.72,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Out of County Processing Fee": {
+   "budgeted_usd": 1430000.0,
+   "actual_usd": 2022156.54,
+   "variance_usd": 592156.54,
+   "variance_pct": 41.41,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Indirect Admin Cost Recovery": {
+   "budgeted_usd": 1850200.0,
+   "actual_usd": 2440643.53,
+   "variance_usd": 590443.5299999998,
+   "variance_pct": 31.91,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Athletic Fees": {
+   "budgeted_usd": 12433000.0,
+   "actual_usd": 12997937.780000001,
+   "variance_usd": 564937.7800000012,
+   "variance_pct": 4.54,
+   "comparable_line_years": 16,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "PU-Collections-pre": {
+   "budgeted_usd": 695100.0,
+   "actual_usd": 152763.91,
+   "variance_usd": -542336.09,
+   "variance_pct": -78.02,
+   "comparable_line_years": 11,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Traffic School Fee": {
+   "budgeted_usd": 1250000.0,
+   "actual_usd": 1757109.8,
+   "variance_usd": 507109.80000000005,
+   "variance_pct": 40.57,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Medicaid/TNCAre thru State": {
+   "budgeted_usd": 1280000.0,
+   "actual_usd": 800461.19,
+   "variance_usd": -479538.81000000006,
+   "variance_pct": -37.46,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Transfer Dept Indirect Admin": {
+   "budgeted_usd": 39000.0,
+   "actual_usd": 509339.25,
+   "variance_usd": 470339.25,
+   "variance_pct": 1206.0,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Plumbing Permit": {
+   "budgeted_usd": 5950000.0,
+   "actual_usd": 5522155.949999999,
+   "variance_usd": -427844.05000000075,
+   "variance_pct": -7.19,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Police Secondary Employ": {
+   "budgeted_usd": 15337700.0,
+   "actual_usd": 15760997.7,
+   "variance_usd": 423297.69999999925,
+   "variance_pct": 2.76,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Plnnd Unit Dev Review": {
+   "budgeted_usd": 448300.0,
+   "actual_usd": 859950.0,
+   "variance_usd": 411650.0,
+   "variance_pct": 91.82,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Attorney Fee-C&M": {
+   "budgeted_usd": 1109400.0,
+   "actual_usd": 1491261.1,
+   "variance_usd": 381861.1000000001,
+   "variance_pct": 34.42,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Personalty - C&M Tax Lit Pri": {
+   "budgeted_usd": 310000.0,
+   "actual_usd": 688727.5,
+   "variance_usd": 378727.5,
+   "variance_pct": 122.17,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Workshop/Seminar Fees": {
+   "budgeted_usd": 800000.0,
+   "actual_usd": 429285.35,
+   "variance_usd": -370714.65,
+   "variance_pct": -46.34,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "TennCare": {
+   "budgeted_usd": 741000.0,
+   "actual_usd": 376051.18000000005,
+   "variance_usd": -364948.81999999995,
+   "variance_pct": -49.25,
+   "comparable_line_years": 8,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Electrical Permit": {
+   "budgeted_usd": 6450000.0,
+   "actual_usd": 6101246.98,
+   "variance_usd": -348753.01999999955,
+   "variance_pct": -5.41,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Gas & Fuel - City": {
+   "budgeted_usd": 36455500.0,
+   "actual_usd": 36117197.010000005,
+   "variance_usd": -338302.98999999464,
+   "variance_pct": -0.93,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Host Fee": {
+   "budgeted_usd": 1200000.0,
+   "actual_usd": 1506381.5899999999,
+   "variance_usd": 306381.58999999985,
+   "variance_pct": 25.53,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Franchises": {
+   "budgeted_usd": 25794000.0,
+   "actual_usd": 26099862.200000003,
+   "variance_usd": 305862.200000003,
+   "variance_pct": 1.19,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Online Sports Betting Tax": {
+   "budgeted_usd": 2556000.0,
+   "actual_usd": 2858131.31,
+   "variance_usd": 302131.31000000006,
+   "variance_pct": 11.82,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Post Mortum Reimbursement": {
+   "budgeted_usd": 450000.0,
+   "actual_usd": 714826.8,
+   "variance_usd": 264826.80000000005,
+   "variance_pct": 58.85,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Intrest/Penalty-Trustee": {
+   "budgeted_usd": 4367600.0,
+   "actual_usd": 4623911.279999999,
+   "variance_usd": 256311.27999999933,
+   "variance_pct": 5.87,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Contribute-Group/Individual": {
+   "budgeted_usd": 254700.0,
+   "actual_usd": 0.0,
+   "variance_usd": -254700.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Real-C & M-pre": {
+   "budgeted_usd": 4906800.0,
+   "actual_usd": 5157499.619999999,
+   "variance_usd": 250699.61999999918,
+   "variance_pct": 5.11,
+   "comparable_line_years": 6,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Bond Interest Tax Credit": {
+   "budgeted_usd": 9843800.0,
+   "actual_usd": 10090377.74,
+   "variance_usd": 246577.74000000022,
+   "variance_pct": 2.5,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Traffic Violation Fine": {
+   "budgeted_usd": 3000000.0,
+   "actual_usd": 3229325.02,
+   "variance_usd": 229325.02000000002,
+   "variance_pct": 7.64,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Commrcl Vhcle Whl Tx": {
+   "budgeted_usd": 7020600.0,
+   "actual_usd": 6792772.98,
+   "variance_usd": -227827.01999999955,
+   "variance_pct": -3.25,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Beer Law Violat'n Fine": {
+   "budgeted_usd": 545000.0,
+   "actual_usd": 319500.0,
+   "variance_usd": -225500.0,
+   "variance_pct": -41.38,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "ACSI EMS EMSM Collections": {
+   "budgeted_usd": 556400.0,
+   "actual_usd": 781506.6799999999,
+   "variance_usd": 225106.67999999993,
+   "variance_pct": 40.46,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Serve Summons Cost": {
+   "budgeted_usd": 3000000.0,
+   "actual_usd": 3219149.6500000004,
+   "variance_usd": 219149.65000000037,
+   "variance_pct": 7.3,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "DTCH-Medicaid/TNCare thruState": {
+   "budgeted_usd": 5542100.0,
+   "actual_usd": 5758851.12,
+   "variance_usd": 216751.1200000001,
+   "variance_pct": 3.91,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Courthouse Security Litig Tax": {
+   "budgeted_usd": 1297100.0,
+   "actual_usd": 1512424.35,
+   "variance_usd": 215324.3500000001,
+   "variance_pct": 16.6,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Environmental Court Fine": {
+   "budgeted_usd": 130000.0,
+   "actual_usd": 331823.65,
+   "variance_usd": 201823.65000000002,
+   "variance_pct": 155.25,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Comm Plan Amend Fees": {
+   "budgeted_usd": 253400.0,
+   "actual_usd": 71650.0,
+   "variance_usd": -181750.0,
+   "variance_pct": -71.72,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "PU - C&M Tax Lit preceeding": {
+   "budgeted_usd": 262100.0,
+   "actual_usd": 85818.64000000001,
+   "variance_usd": -176281.36,
+   "variance_pct": -67.26,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Mineral Servernce Tax": {
+   "budgeted_usd": 1784600.0,
+   "actual_usd": 1612558.04,
+   "variance_usd": -172041.95999999996,
+   "variance_pct": -9.64,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Personalty-Trustee-prior": {
+   "budgeted_usd": 260300.0,
+   "actual_usd": 90028.46,
+   "variance_usd": -170271.53999999998,
+   "variance_pct": -65.41,
+   "comparable_line_years": 6,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "TN Telecomm Sales Tax": {
+   "budgeted_usd": 2825000.0,
+   "actual_usd": 2664165.1,
+   "variance_usd": -160834.8999999999,
+   "variance_pct": -5.69,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Gas & Fuel - Cnty": {
+   "budgeted_usd": 19477400.0,
+   "actual_usd": 19318563.689999998,
+   "variance_usd": -158836.31000000238,
+   "variance_pct": -0.82,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Other": {
+   "budgeted_usd": 200000.0,
+   "actual_usd": 41741.95,
+   "variance_usd": -158258.05,
+   "variance_pct": -79.13,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Jail Construc/Upgrad Litigat": {
+   "budgeted_usd": 374000.0,
+   "actual_usd": 529700.21,
+   "variance_usd": 155700.20999999996,
+   "variance_pct": 41.63,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Other PVH Company Certificates": {
+   "budgeted_usd": 81500.0,
+   "actual_usd": 232370.0,
+   "variance_usd": 150870.0,
+   "variance_pct": 185.12,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Pet Registration": {
+   "budgeted_usd": 762000.0,
+   "actual_usd": 905584.3,
+   "variance_usd": 143584.30000000005,
+   "variance_pct": 18.84,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Ent Transp Conv & Necessity Fee": {
+   "budgeted_usd": 250000.0,
+   "actual_usd": 385625.0,
+   "variance_usd": 135625.0,
+   "variance_pct": 54.25,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Fire Protection": {
+   "budgeted_usd": 325000.0,
+   "actual_usd": 458232.0,
+   "variance_usd": 133232.0,
+   "variance_pct": 40.99,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "AlcBev Privelege Tax": {
+   "budgeted_usd": 1059800.0,
+   "actual_usd": 930420.0,
+   "variance_usd": -129380.0,
+   "variance_pct": -12.21,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Shared Urban Mobility D": {
+   "budgeted_usd": 483000.0,
+   "actual_usd": 609345.0,
+   "variance_usd": 126345.0,
+   "variance_pct": 26.16,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Facility Use Fee": {
+   "budgeted_usd": 2014400.0,
+   "actual_usd": 1892485.79,
+   "variance_usd": -121914.20999999996,
+   "variance_pct": -6.05,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Court Clerks-Fines & Costs": {
+   "budgeted_usd": 359800.0,
+   "actual_usd": 242211.81,
+   "variance_usd": -117588.19,
+   "variance_pct": -32.68,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Archives and Records Management": {
+   "budgeted_usd": 474100.0,
+   "actual_usd": 358533.98,
+   "variance_usd": -115566.02000000002,
+   "variance_pct": -24.38,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Air Pollution Permit": {
+   "budgeted_usd": 330000.0,
+   "actual_usd": 441793.64,
+   "variance_usd": 111793.64000000001,
+   "variance_pct": 33.88,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Gen Services Support": {
+   "budgeted_usd": 2154300.0,
+   "actual_usd": 2047501.49,
+   "variance_usd": -106798.51000000001,
+   "variance_pct": -4.96,
+   "comparable_line_years": 8,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Taxicab License": {
+   "budgeted_usd": 38000.0,
+   "actual_usd": 142685.0,
+   "variance_usd": 104685.0,
+   "variance_pct": 275.49,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Fed thru State PassThru": {
+   "budgeted_usd": 750000.0,
+   "actual_usd": 851512.99,
+   "variance_usd": 101512.98999999999,
+   "variance_pct": 13.54,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Small Wireless Facility Fee": {
+   "budgeted_usd": 64000.0,
+   "actual_usd": 162387.86,
+   "variance_usd": 98387.85999999999,
+   "variance_pct": 153.73,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Re-sale Inventory": {
+   "budgeted_usd": 65000.0,
+   "actual_usd": 162308.0,
+   "variance_usd": 97308.0,
+   "variance_pct": 149.7,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Impound/Boarding Fees": {
+   "budgeted_usd": 100000.0,
+   "actual_usd": 8867.0,
+   "variance_usd": -91133.0,
+   "variance_pct": -91.13,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Litigation Tax": {
+   "budgeted_usd": 541500.0,
+   "actual_usd": 628818.7,
+   "variance_usd": 87318.69999999995,
+   "variance_pct": 16.13,
+   "comparable_line_years": 10,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Metro Courts-Fines & Costs": {
+   "budgeted_usd": 490700.0,
+   "actual_usd": 405019.6,
+   "variance_usd": -85680.40000000002,
+   "variance_pct": -17.46,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Ent Transp Permit Fee": {
+   "budgeted_usd": 85000.0,
+   "actual_usd": 10350.0,
+   "variance_usd": -74650.0,
+   "variance_pct": -87.82,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Foreign Trade Zone": {
+   "budgeted_usd": 100000.0,
+   "actual_usd": 28500.0,
+   "variance_usd": -71500.0,
+   "variance_pct": -71.5,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Tax summoms fee-personaly": {
+   "budgeted_usd": 87400.0,
+   "actual_usd": 25253.41,
+   "variance_usd": -62146.59,
+   "variance_pct": -71.11,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Sidewalk Waiver Reviews": {
+   "budgeted_usd": 60000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -60000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Tattoo License": {
+   "budgeted_usd": 70000.0,
+   "actual_usd": 127940.0,
+   "variance_usd": 57940.0,
+   "variance_pct": 82.77,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "ECD": {
+   "budgeted_usd": 1402000.0,
+   "actual_usd": 1459719.0099999998,
+   "variance_usd": 57719.00999999978,
+   "variance_pct": 4.12,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Other PVH Driver Permit": {
+   "budgeted_usd": 40400.0,
+   "actual_usd": 95360.0,
+   "variance_usd": 54960.0,
+   "variance_pct": 136.04,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Subdivision Review Fee": {
+   "budgeted_usd": 922000.0,
+   "actual_usd": 867245.0,
+   "variance_usd": -54755.0,
+   "variance_pct": -5.94,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Family Planning Fees": {
+   "budgeted_usd": 60000.0,
+   "actual_usd": 5951.280000000001,
+   "variance_usd": -54048.72,
+   "variance_pct": -90.08,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Engineering Fee": {
+   "budgeted_usd": 62000.0,
+   "actual_usd": 114550.26000000001,
+   "variance_usd": 52550.26000000001,
+   "variance_pct": 84.76,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "TN MNPS Career Teacher Prg": {
+   "budgeted_usd": 1300000.0,
+   "actual_usd": 1249233.77,
+   "variance_usd": -50766.22999999998,
+   "variance_pct": -3.91,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Metro Legal Services": {
+   "budgeted_usd": 4914800.0,
+   "actual_usd": 4866800.0,
+   "variance_usd": -48000.0,
+   "variance_pct": -0.98,
+   "comparable_line_years": 12,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Primary Clinic Fee Individua": {
+   "budgeted_usd": 282000.0,
+   "actual_usd": 234660.54,
+   "variance_usd": -47339.45999999999,
+   "variance_pct": -16.79,
+   "comparable_line_years": 6,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "BTC Prescription Co-Pymts": {
+   "budgeted_usd": 50000.0,
+   "actual_usd": 2815.0,
+   "variance_usd": -47185.0,
+   "variance_pct": -94.37,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "TN Beer Tax Allocation": {
+   "budgeted_usd": 521800.0,
+   "actual_usd": 476382.04,
+   "variance_usd": -45417.96000000002,
+   "variance_pct": -8.7,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Event & Film Permit": {
+   "budgeted_usd": 128500.0,
+   "actual_usd": 173916.29,
+   "variance_usd": 45416.29000000001,
+   "variance_pct": 35.34,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Vending": {
+   "budgeted_usd": 50000.0,
+   "actual_usd": 5600.0,
+   "variance_usd": -44400.0,
+   "variance_pct": -88.8,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Litigation Tax GSC Judges": {
+   "budgeted_usd": 115000.0,
+   "actual_usd": 156955.02000000002,
+   "variance_usd": 41955.02000000002,
+   "variance_pct": 36.48,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "DUI & Safety Ed Prog Fee": {
+   "budgeted_usd": 140000.0,
+   "actual_usd": 100958.6,
+   "variance_usd": -39041.399999999994,
+   "variance_pct": -27.89,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Concessions": {
+   "budgeted_usd": 182800.0,
+   "actual_usd": 221273.38,
+   "variance_usd": 38473.380000000005,
+   "variance_pct": 21.05,
+   "comparable_line_years": 15,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Alc Bev Tax Apportion": {
+   "budgeted_usd": 2448600.0,
+   "actual_usd": 2410557.96,
+   "variance_usd": -38042.04000000004,
+   "variance_pct": -1.55,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Gain(Loss) Equip/Other": {
+   "budgeted_usd": 100000.0,
+   "actual_usd": 69134.3,
+   "variance_usd": -30865.699999999997,
+   "variance_pct": -30.87,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "PU - C&M Tax Lit Prior": {
+   "budgeted_usd": 30500.0,
+   "actual_usd": 0.0,
+   "variance_usd": -30500.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 10,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Marriage License": {
+   "budgeted_usd": 165000.0,
+   "actual_usd": 195357.07,
+   "variance_usd": 30357.070000000007,
+   "variance_pct": 18.4,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Fantasy Sports Tax": {
+   "budgeted_usd": 17800.0,
+   "actual_usd": 48146.47,
+   "variance_usd": 30346.47,
+   "variance_pct": 170.49,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Misc. Rebates": {
+   "budgeted_usd": 30000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -30000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Certificates-Vital Statistic": {
+   "budgeted_usd": 2000000.0,
+   "actual_usd": 1972537.49,
+   "variance_usd": -27462.51000000001,
+   "variance_pct": -1.37,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Tax Summons Fee": {
+   "budgeted_usd": 147800.0,
+   "actual_usd": 121180.82,
+   "variance_usd": -26619.179999999993,
+   "variance_pct": -18.01,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Garbage & Junk": {
+   "budgeted_usd": 39000.0,
+   "actual_usd": 16848.45,
+   "variance_usd": -22151.55,
+   "variance_pct": -56.8,
+   "comparable_line_years": 3,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Finders Fee-Rtn SSI": {
+   "budgeted_usd": 100000.0,
+   "actual_usd": 78200.0,
+   "variance_usd": -21800.0,
+   "variance_pct": -21.8,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Gas Inspection Fees": {
+   "budgeted_usd": 2838800.0,
+   "actual_usd": 2818745.18,
+   "variance_usd": -20054.819999999832,
+   "variance_pct": -0.71,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Background Check": {
+   "budgeted_usd": 20000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -20000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "State Inspection-Summer Food": {
+   "budgeted_usd": 18000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -18000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Trffc Violat'n Admn Fee": {
+   "budgeted_usd": 27000.0,
+   "actual_usd": 41536.8,
+   "variance_usd": 14536.800000000003,
+   "variance_pct": 53.84,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Lobbyist Registration": {
+   "budgeted_usd": 49000.0,
+   "actual_usd": 63100.0,
+   "variance_usd": 14100.0,
+   "variance_pct": 28.78,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Sale-Confiscated Prop": {
+   "budgeted_usd": 12000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -12000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Other PVH Vehicle Permit": {
+   "budgeted_usd": 8500.0,
+   "actual_usd": 20215.0,
+   "variance_usd": 11715.0,
+   "variance_pct": 137.82,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "DUI Program": {
+   "budgeted_usd": 42000.0,
+   "actual_usd": 30390.63,
+   "variance_usd": -11609.369999999999,
+   "variance_pct": -27.64,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Taxicab Driver Permit": {
+   "budgeted_usd": 40000.0,
+   "actual_usd": 51150.0,
+   "variance_usd": 11150.0,
+   "variance_pct": 27.88,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Beer Permit Priv Tax": {
+   "budgeted_usd": 465000.0,
+   "actual_usd": 475147.56,
+   "variance_usd": 10147.559999999998,
+   "variance_pct": 2.18,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Other TN Gov't Agencies": {
+   "budgeted_usd": 10000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -10000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Adult Entertainment Lic": {
+   "budgeted_usd": 78600.0,
+   "actual_usd": 69164.0,
+   "variance_usd": -9436.0,
+   "variance_pct": -12.01,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "MTA": {
+   "budgeted_usd": 192900.0,
+   "actual_usd": 185329.0,
+   "variance_usd": -7571.0,
+   "variance_pct": -3.92,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Emrgncy Wrckr License": {
+   "budgeted_usd": 35000.0,
+   "actual_usd": 42465.0,
+   "variance_usd": 7465.0,
+   "variance_pct": 21.33,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Booting Service License": {
+   "budgeted_usd": 15000.0,
+   "actual_usd": 8010.0,
+   "variance_usd": -6990.0,
+   "variance_pct": -46.6,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Ent Transp Background Check Fee": {
+   "budgeted_usd": 9100.0,
+   "actual_usd": 2200.0,
+   "variance_usd": -6900.0,
+   "variance_pct": -75.82,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "CCC Probation Fees": {
+   "budgeted_usd": 35000.0,
+   "actual_usd": 28587.33,
+   "variance_usd": -6412.669999999998,
+   "variance_pct": -18.32,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Wrecker Permit": {
+   "budgeted_usd": 14000.0,
+   "actual_usd": 20340.0,
+   "variance_usd": 6340.0,
+   "variance_pct": 45.29,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Indigent Defendant Cost": {
+   "budgeted_usd": 32000.0,
+   "actual_usd": 25700.64,
+   "variance_usd": -6299.360000000001,
+   "variance_pct": -19.69,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Fees-BBD Training": {
+   "budgeted_usd": 800.0,
+   "actual_usd": 6900.0,
+   "variance_usd": 6100.0,
+   "variance_pct": 762.5,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Gen Wrecker License": {
+   "budgeted_usd": 19000.0,
+   "actual_usd": 12955.0,
+   "variance_usd": -6045.0,
+   "variance_pct": -31.82,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Chicken Permit": {
+   "budgeted_usd": 13600.0,
+   "actual_usd": 7925.0,
+   "variance_usd": -5675.0,
+   "variance_pct": -41.73,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Police Investigation Fee": {
+   "budgeted_usd": 13000.0,
+   "actual_usd": 7485.1,
+   "variance_usd": -5514.9,
+   "variance_pct": -42.42,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Appeals-Codes": {
+   "budgeted_usd": 544000.0,
+   "actual_usd": 539186.3,
+   "variance_usd": -4813.699999999953,
+   "variance_pct": -0.88,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Spec Police Commiss'n": {
+   "budgeted_usd": 28000.0,
+   "actual_usd": 23425.0,
+   "variance_usd": -4575.0,
+   "variance_pct": -16.34,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Ent Transp App Fee": {
+   "budgeted_usd": 36200.0,
+   "actual_usd": 40700.0,
+   "variance_usd": 4500.0,
+   "variance_pct": 12.43,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Library Fees": {
+   "budgeted_usd": 150000.0,
+   "actual_usd": 146617.91,
+   "variance_usd": -3382.0899999999965,
+   "variance_pct": -2.25,
+   "comparable_line_years": 6,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Video": {
+   "budgeted_usd": 23000.0,
+   "actual_usd": 19672.32,
+   "variance_usd": -3327.6800000000003,
+   "variance_pct": -14.47,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Pet Dogs Outdoor Dining Permit": {
+   "budgeted_usd": 2000.0,
+   "actual_usd": 5030.0,
+   "variance_usd": 3030.0,
+   "variance_pct": 151.5,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "External Source Recovery": {
+   "budgeted_usd": 3000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -3000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Pedi Vehicle License": {
+   "budgeted_usd": 8700.0,
+   "actual_usd": 11665.0,
+   "variance_usd": 2965.0,
+   "variance_pct": 34.08,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Low Speed Vehicle License": {
+   "budgeted_usd": 7000.0,
+   "actual_usd": 4125.0,
+   "variance_usd": -2875.0,
+   "variance_pct": -41.07,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Courtroom Security Enhanc Fee": {
+   "budgeted_usd": 48300.0,
+   "actual_usd": 45740.229999999996,
+   "variance_usd": -2559.770000000004,
+   "variance_pct": -5.3,
+   "comparable_line_years": 4,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Environmntl Court Pnlty": {
+   "budgeted_usd": 265000.0,
+   "actual_usd": 267469.08999999997,
+   "variance_usd": 2469.0899999999674,
+   "variance_pct": 0.93,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "DUI Fines": {
+   "budgeted_usd": 335500.0,
+   "actual_usd": 337967.69,
+   "variance_usd": 2467.6900000000023,
+   "variance_pct": 0.74,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Pedi Vehicle Permit": {
+   "budgeted_usd": 6000.0,
+   "actual_usd": 8140.0,
+   "variance_usd": 2140.0,
+   "variance_pct": 35.67,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Game/Fish Violation Fine": {
+   "budgeted_usd": 3500.0,
+   "actual_usd": 5629.49,
+   "variance_usd": 2129.49,
+   "variance_pct": 60.84,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Voter Registration Lists": {
+   "budgeted_usd": 6000.0,
+   "actual_usd": 3933.9,
+   "variance_usd": -2066.1,
+   "variance_pct": -34.44,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Medical Reports": {
+   "budgeted_usd": 2000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -2000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Offender Program Income": {
+   "budgeted_usd": 2000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -2000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Prmry Clnc-Insurance": {
+   "budgeted_usd": 2000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -2000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Low Speed Vehicle Permit": {
+   "budgeted_usd": 6000.0,
+   "actual_usd": 4130.0,
+   "variance_usd": -1870.0,
+   "variance_pct": -31.17,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "BBD Pre-inspection Fees": {
+   "budgeted_usd": 2000.0,
+   "actual_usd": 3800.0,
+   "variance_usd": 1800.0,
+   "variance_pct": 90.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Special Priv License": {
+   "budgeted_usd": 9000.0,
+   "actual_usd": 7555.38,
+   "variance_usd": -1444.62,
+   "variance_pct": -16.05,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Beer Permit": {
+   "budgeted_usd": 225000.0,
+   "actual_usd": 226419.65000000002,
+   "variance_usd": 1419.6500000000233,
+   "variance_pct": 0.63,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "TN Funded Programs": {
+   "budgeted_usd": 29900.0,
+   "actual_usd": 28592.25,
+   "variance_usd": -1307.75,
+   "variance_pct": -4.37,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Landlord Registration Fees": {
+   "budgeted_usd": 144700.0,
+   "actual_usd": 143459.2,
+   "variance_usd": -1240.7999999999884,
+   "variance_pct": -0.86,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Court Ordered Restitutions": {
+   "budgeted_usd": 2500.0,
+   "actual_usd": 1331.64,
+   "variance_usd": -1168.36,
+   "variance_pct": -46.73,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Return Prisoners Cost": {
+   "budgeted_usd": 14000.0,
+   "actual_usd": 13017.240000000002,
+   "variance_usd": -982.7599999999984,
+   "variance_pct": -7.02,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Legal Services": {
+   "budgeted_usd": 9800.0,
+   "actual_usd": 8868.78,
+   "variance_usd": -931.2199999999993,
+   "variance_pct": -9.5,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "St & Alley Map Amend": {
+   "budgeted_usd": 15000.0,
+   "actual_usd": 15700.0,
+   "variance_usd": 700.0,
+   "variance_pct": 4.67,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Commercial Solicitation Permit": {
+   "budgeted_usd": 900.0,
+   "actual_usd": 1590.0,
+   "variance_usd": 690.0,
+   "variance_pct": 76.67,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Breath Alc Conc Test Fee": {
+   "budgeted_usd": 5500.0,
+   "actual_usd": 4810.71,
+   "variance_usd": -689.29,
+   "variance_pct": -12.53,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Permitted Solicitor Badge Fee": {
+   "budgeted_usd": 3600.0,
+   "actual_usd": 4251.0,
+   "variance_usd": 651.0,
+   "variance_pct": 18.08,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Victims Assistance Assessment": {
+   "budgeted_usd": 7800.0,
+   "actual_usd": 7176.34,
+   "variance_usd": -623.6599999999999,
+   "variance_pct": -8.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Pre-Trial Diversion Cost": {
+   "budgeted_usd": 600.0,
+   "actual_usd": 0.0,
+   "variance_usd": -600.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Horse-Drawn Carriage License": {
+   "budgeted_usd": 6000.0,
+   "actual_usd": 6410.0,
+   "variance_usd": 410.0,
+   "variance_pct": 6.83,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "BBD Retail Liquor Measurement Fee": {
+   "budgeted_usd": 600.0,
+   "actual_usd": 1000.0,
+   "variance_usd": 400.0,
+   "variance_pct": 66.67,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Maps": {
+   "budgeted_usd": 400.0,
+   "actual_usd": 0.0,
+   "variance_usd": -400.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Helping Schools License": {
+   "budgeted_usd": 6000.0,
+   "actual_usd": 6303.24,
+   "variance_usd": 303.2399999999998,
+   "variance_pct": 5.05,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Arborist License": {
+   "budgeted_usd": 200.0,
+   "actual_usd": 500.0,
+   "variance_usd": 300.0,
+   "variance_pct": 150.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Tattoo Parlors-Civil Fine": {
+   "budgeted_usd": 1000.0,
+   "actual_usd": 725.0,
+   "variance_usd": -275.0,
+   "variance_pct": -27.5,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Impact Demo Prog Fee": {
+   "budgeted_usd": 200.0,
+   "actual_usd": 0.0,
+   "variance_usd": -200.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Pawnbroker License": {
+   "budgeted_usd": 200.0,
+   "actual_usd": 0.0,
+   "variance_usd": -200.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Code Books": {
+   "budgeted_usd": 100.0,
+   "actual_usd": 0.0,
+   "variance_usd": -100.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Codes Offender School Fee": {
+   "budgeted_usd": 100.0,
+   "actual_usd": 190.0,
+   "variance_usd": 90.0,
+   "variance_pct": 90.0,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  },
+  "Convention Center Authority": {
+   "budgeted_usd": 883200.0,
+   "actual_usd": 883200.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "E911": {
+   "budgeted_usd": 9800.0,
+   "actual_usd": 9800.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Hospital Authority": {
+   "budgeted_usd": 11923000.0,
+   "actual_usd": 11923000.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Transfer Energy Plan": {
+   "budgeted_usd": 377800.0,
+   "actual_usd": 377800.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Transfer Police Service": {
+   "budgeted_usd": 962000.0,
+   "actual_usd": 962000.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 2,
+   "years_present": 2,
+   "small_group_flag": true
+  },
+  "Transfer Stadium Debt": {
+   "budgeted_usd": 3200000.0,
+   "actual_usd": 3200000.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 1,
+   "years_present": 1,
+   "small_group_flag": true
+  }
+ },
+ "by_account_all_years": {
+  "Local Option Sales Tax": {
+   "budgeted_usd": 6643741919.0,
+   "actual_usd": 6979808807.41,
+   "variance_usd": 336066888.40999985,
+   "variance_pct": 5.06,
+   "comparable_line_years": 59,
+   "years_present": 16
+  },
+  "TN MNPS Basic Educ. Program": {
+   "budgeted_usd": 3905964093.0,
+   "actual_usd": 3578921679.1400003,
+   "variance_usd": -327042413.85999966,
+   "variance_pct": -8.37,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Business Tax": {
+   "budgeted_usd": 567777273.0,
+   "actual_usd": 644354203.97,
+   "variance_usd": 76576930.97000003,
+   "variance_pct": 13.49,
+   "comparable_line_years": 28,
+   "years_present": 16
+  },
+  "AlcBev Gross Rcpt Tax": {
+   "budgeted_usd": 401075630.0,
+   "actual_usd": 457110748.56,
+   "variance_usd": 56035118.56,
+   "variance_pct": 13.97,
+   "comparable_line_years": 54,
+   "years_present": 16
+  },
+  "Gain(Loss) Real Property": {
+   "budgeted_usd": 76763122.0,
+   "actual_usd": 32530348.7,
+   "variance_usd": -44232773.3,
+   "variance_pct": -57.62,
+   "comparable_line_years": 9,
+   "years_present": 8
+  },
+  "TN Excise Tax Allocation": {
+   "budgeted_usd": 125523448.0,
+   "actual_usd": 168927554.70000002,
+   "variance_usd": 43404106.70000002,
+   "variance_pct": 34.58,
+   "comparable_line_years": 19,
+   "years_present": 15
+  },
+  "Delinqnt RealPrpTaxSold-cur yr": {
+   "budgeted_usd": 288772398.0,
+   "actual_usd": 245631208.13,
+   "variance_usd": -43141189.870000005,
+   "variance_pct": -14.94,
+   "comparable_line_years": 72,
+   "years_present": 12
+  },
+  "In Lieu-current": {
+   "budgeted_usd": 907572376.0,
+   "actual_usd": 944174843.0799999,
+   "variance_usd": 36602467.07999992,
+   "variance_pct": 4.03,
+   "comparable_line_years": 48,
+   "years_present": 16
+  },
+  "Building Permit": {
+   "budgeted_usd": 159614924.0,
+   "actual_usd": 193161377.18,
+   "variance_usd": 33546453.180000007,
+   "variance_pct": 21.02,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "TN Sales Tax Levy": {
+   "budgeted_usd": 659796352.0,
+   "actual_usd": 691716534.23,
+   "variance_usd": 31920182.23000002,
+   "variance_pct": 4.84,
+   "comparable_line_years": 28,
+   "years_present": 16
+  },
+  "Elctd Officls-Comm & Fees": {
+   "budgeted_usd": 143292610.0,
+   "actual_usd": 174848092.17999998,
+   "variance_usd": 31555482.179999977,
+   "variance_pct": 22.02,
+   "comparable_line_years": 32,
+   "years_present": 16
+  },
+  "Bond Interest Tax Credit": {
+   "budgeted_usd": 48669300.0,
+   "actual_usd": 19934172.64,
+   "variance_usd": -28735127.36,
+   "variance_pct": -59.04,
+   "comparable_line_years": 10,
+   "years_present": 10
+  },
+  "Transfer Debt Service": {
+   "budgeted_usd": 124755400.0,
+   "actual_usd": 152605295.65,
+   "variance_usd": 27849895.650000006,
+   "variance_pct": 22.32,
+   "comparable_line_years": 31,
+   "years_present": 16
+  },
+  "Income Tax": {
+   "budgeted_usd": 102702821.0,
+   "actual_usd": 128754729.26999998,
+   "variance_usd": 26051908.26999998,
+   "variance_pct": 25.37,
+   "comparable_line_years": 13,
+   "years_present": 12
+  },
+  "Personal Prop-current": {
+   "budgeted_usd": 775189115.0,
+   "actual_usd": 753786568.02,
+   "variance_usd": -21402546.98000002,
+   "variance_pct": -2.76,
+   "comparable_line_years": 96,
+   "years_present": 16
+  },
+  "Real-Collectn-pre": {
+   "budgeted_usd": 69808430.0,
+   "actual_usd": 49460084.39000001,
+   "variance_usd": -20348345.609999992,
+   "variance_pct": -29.15,
+   "comparable_line_years": 89,
+   "years_present": 15
+  },
+  "Transfer Operational": {
+   "budgeted_usd": 406729442.0,
+   "actual_usd": 388466936.44,
+   "variance_usd": -18262505.560000002,
+   "variance_pct": -4.49,
+   "comparable_line_years": 169,
+   "years_present": 16
+  },
+  "TN Cost Reimbursement": {
+   "budgeted_usd": 94269545.0,
+   "actual_usd": 77529604.63,
+   "variance_usd": -16739940.370000005,
+   "variance_pct": -17.76,
+   "comparable_line_years": 207,
+   "years_present": 16
+  },
+  "Public Utility-current": {
+   "budgeted_usd": 448410200.0,
+   "actual_usd": 435511383.02000004,
+   "variance_usd": -12898816.97999996,
+   "variance_pct": -2.88,
+   "comparable_line_years": 96,
+   "years_present": 16
+  },
+  "Jail Inmate Reimbursment": {
+   "budgeted_usd": 104445396.0,
+   "actual_usd": 116585778.38999999,
+   "variance_usd": 12140382.389999986,
+   "variance_pct": 11.62,
+   "comparable_line_years": 30,
+   "years_present": 16
+  },
+  "DTCH-Emergency Ambulance": {
+   "budgeted_usd": 50218900.0,
+   "actual_usd": 61091255.73,
+   "variance_usd": 10872355.729999997,
+   "variance_pct": 21.65,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "Transfer Hotel Occupancy": {
+   "budgeted_usd": 163716159.0,
+   "actual_usd": 173596395.52,
+   "variance_usd": 9880236.52000001,
+   "variance_pct": 6.03,
+   "comparable_line_years": 19,
+   "years_present": 16
+  },
+  "DTCH-Medicare thru OtherPassT": {
+   "budgeted_usd": 36048700.0,
+   "actual_usd": 45790924.26,
+   "variance_usd": 9742224.259999998,
+   "variance_pct": 27.03,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "Franchises-Cable TV": {
+   "budgeted_usd": 134171417.0,
+   "actual_usd": 124603712.88,
+   "variance_usd": -9567704.120000005,
+   "variance_pct": -7.13,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Police Secondary Employ": {
+   "budgeted_usd": 65397700.0,
+   "actual_usd": 56075879.220000006,
+   "variance_usd": -9321820.779999994,
+   "variance_pct": -14.25,
+   "comparable_line_years": 12,
+   "years_present": 12
+  },
+  "Temp Street Close Permit": {
+   "budgeted_usd": 28896966.0,
+   "actual_usd": 37179454.75,
+   "variance_usd": 8282488.75,
+   "variance_pct": 28.66,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Wholesale Beer Tax": {
+   "budgeted_usd": 290347013.0,
+   "actual_usd": 298295628.76,
+   "variance_usd": 7948615.75999999,
+   "variance_pct": 2.74,
+   "comparable_line_years": 19,
+   "years_present": 16
+  },
+  "Wholesale Liquor Tax": {
+   "budgeted_usd": 95924305.0,
+   "actual_usd": 103597514.32,
+   "variance_usd": 7673209.319999993,
+   "variance_pct": 8.0,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Athletic Fees": {
+   "budgeted_usd": 80589113.0,
+   "actual_usd": 72945838.75,
+   "variance_usd": -7643274.25,
+   "variance_pct": -9.48,
+   "comparable_line_years": 134,
+   "years_present": 16
+  },
+  "Electrical Permit": {
+   "budgeted_usd": 32087005.0,
+   "actual_usd": 39157143.489999995,
+   "variance_usd": 7070138.489999995,
+   "variance_pct": 22.03,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Excavation Permit": {
+   "budgeted_usd": 20175659.0,
+   "actual_usd": 27130241.6,
+   "variance_usd": 6954582.6000000015,
+   "variance_pct": 34.47,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Franchises": {
+   "budgeted_usd": 171239783.0,
+   "actual_usd": 164462929.59,
+   "variance_usd": -6776853.409999996,
+   "variance_pct": -3.96,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "US Marshall Reimbursement": {
+   "budgeted_usd": 20625012.0,
+   "actual_usd": 14611715.09,
+   "variance_usd": -6013296.91,
+   "variance_pct": -29.16,
+   "comparable_line_years": 14,
+   "years_present": 14
+  },
+  "Transfer MNPS Transportation": {
+   "budgeted_usd": 6384324.0,
+   "actual_usd": 722897.0700000001,
+   "variance_usd": -5661426.93,
+   "variance_pct": -88.68,
+   "comparable_line_years": 12,
+   "years_present": 11
+  },
+  "Plumbing Permit": {
+   "budgeted_usd": 24654029.0,
+   "actual_usd": 30224790.549999997,
+   "variance_usd": 5570761.549999997,
+   "variance_pct": 22.6,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Intrest/Penalty-Collections": {
+   "budgeted_usd": 10035893.0,
+   "actual_usd": 15498831.760000002,
+   "variance_usd": 5462938.760000002,
+   "variance_pct": 54.43,
+   "comparable_line_years": 32,
+   "years_present": 16
+  },
+  "DTCH-Medicaid/TNCare thruState": {
+   "budgeted_usd": 11497700.0,
+   "actual_usd": 16906634.939999998,
+   "variance_usd": 5408934.939999998,
+   "variance_pct": 47.04,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "Gas Code Permit": {
+   "budgeted_usd": 26993240.0,
+   "actual_usd": 32350024.61,
+   "variance_usd": 5356784.609999999,
+   "variance_pct": 19.84,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Transfer HOT Short-term Rental": {
+   "budgeted_usd": 16152300.0,
+   "actual_usd": 21269636.32,
+   "variance_usd": 5117336.32,
+   "variance_pct": 31.68,
+   "comparable_line_years": 10,
+   "years_present": 10
+  },
+  "Convention Center Authority": {
+   "budgeted_usd": 58532800.0,
+   "actual_usd": 63532800.0,
+   "variance_usd": 5000000.0,
+   "variance_pct": 8.54,
+   "comparable_line_years": 8,
+   "years_present": 8
+  },
+  "Real Property-Trustee-prior": {
+   "budgeted_usd": 187100.0,
+   "actual_usd": 5167019.05,
+   "variance_usd": 4979919.05,
+   "variance_pct": 2661.63,
+   "comparable_line_years": 18,
+   "years_present": 3
+  },
+  "Transfer Self Fund Debt": {
+   "budgeted_usd": 83644650.0,
+   "actual_usd": 79270650.0,
+   "variance_usd": -4374000.0,
+   "variance_pct": -5.23,
+   "comparable_line_years": 30,
+   "years_present": 16
+  },
+  "EMSM-Emergency Ambulance": {
+   "budgeted_usd": 43137855.0,
+   "actual_usd": 38987668.1,
+   "variance_usd": -4150186.8999999985,
+   "variance_pct": -9.62,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Real Prop-current": {
+   "budgeted_usd": 15458544729.0,
+   "actual_usd": 15454533110.57,
+   "variance_usd": -4011618.430000305,
+   "variance_pct": -0.03,
+   "comparable_line_years": 96,
+   "years_present": 16
+  },
+  "EMS-Medicaid Supplemental Prgm": {
+   "budgeted_usd": 8519600.0,
+   "actual_usd": 12014230.01,
+   "variance_usd": 3494630.01,
+   "variance_pct": 41.02,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "Parking": {
+   "budgeted_usd": 22350798.0,
+   "actual_usd": 19268056.02,
+   "variance_usd": -3082741.9800000004,
+   "variance_pct": -13.79,
+   "comparable_line_years": 17,
+   "years_present": 14
+  },
+  "Intrest/Penalty-Trustee": {
+   "budgeted_usd": 15326440.0,
+   "actual_usd": 18404431.349999998,
+   "variance_usd": 3077991.3499999978,
+   "variance_pct": 20.08,
+   "comparable_line_years": 32,
+   "years_present": 16
+  },
+  "Attorney Fee-C&M": {
+   "budgeted_usd": 9761340.0,
+   "actual_usd": 6804387.199999999,
+   "variance_usd": -2956952.8000000007,
+   "variance_pct": -30.29,
+   "comparable_line_years": 18,
+   "years_present": 16
+  },
+  "MARS-Medicaid/TNCare thruOther": {
+   "budgeted_usd": 6236400.0,
+   "actual_usd": 3408456.78,
+   "variance_usd": -2827943.22,
+   "variance_pct": -45.35,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "DUI & Safety Ed Prog Fee": {
+   "budgeted_usd": 5529491.0,
+   "actual_usd": 2731269.45,
+   "variance_usd": -2798221.55,
+   "variance_pct": -50.61,
+   "comparable_line_years": 17,
+   "years_present": 16
+  },
+  "Real Property-C&M-prior": {
+   "budgeted_usd": 3344855.0,
+   "actual_usd": 6105179.149999999,
+   "variance_usd": 2760324.1499999994,
+   "variance_pct": 82.52,
+   "comparable_line_years": 75,
+   "years_present": 16
+  },
+  "Transfer Dept Indirect Admin": {
+   "budgeted_usd": 2650781.0,
+   "actual_usd": 5195361.83,
+   "variance_usd": 2544580.83,
+   "variance_pct": 95.99,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Transfer MNPS Indirect": {
+   "budgeted_usd": 40380434.0,
+   "actual_usd": 42918625.46,
+   "variance_usd": 2538191.460000001,
+   "variance_pct": 6.29,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "TN MNPS Career Teacher Prg": {
+   "budgeted_usd": 24719936.0,
+   "actual_usd": 22209255.19,
+   "variance_usd": -2510680.8099999987,
+   "variance_pct": -10.16,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Back Door Garbage": {
+   "budgeted_usd": 3310345.0,
+   "actual_usd": 841168.38,
+   "variance_usd": -2469176.62,
+   "variance_pct": -74.59,
+   "comparable_line_years": 13,
+   "years_present": 13
+  },
+  "Court Clerks-Comm & Fees": {
+   "budgeted_usd": 87529909.0,
+   "actual_usd": 85064923.91000001,
+   "variance_usd": -2464985.0899999887,
+   "variance_pct": -2.82,
+   "comparable_line_years": 63,
+   "years_present": 16
+  },
+  "TN MNPS Excess Cost": {
+   "budgeted_usd": 14389145.0,
+   "actual_usd": 11995108.9,
+   "variance_usd": -2394036.0999999996,
+   "variance_pct": -16.64,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Intrest/Penalty-C&M": {
+   "budgeted_usd": 7347413.0,
+   "actual_usd": 9711653.94,
+   "variance_usd": 2364240.9399999995,
+   "variance_pct": 32.18,
+   "comparable_line_years": 32,
+   "years_present": 16
+  },
+  "MNPS TISA": {
+   "budgeted_usd": 280000000.0,
+   "actual_usd": 277739472.26,
+   "variance_usd": -2260527.7400000095,
+   "variance_pct": -0.81,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Subrogation Recovery": {
+   "budgeted_usd": 2203460.0,
+   "actual_usd": 6226.88,
+   "variance_usd": -2197233.12,
+   "variance_pct": -99.72,
+   "comparable_line_years": 24,
+   "years_present": 12
+  },
+  "ACSI EMS EMSM Collections": {
+   "budgeted_usd": 2508400.0,
+   "actual_usd": 4697894.55,
+   "variance_usd": 2189494.55,
+   "variance_pct": 87.29,
+   "comparable_line_years": 10,
+   "years_present": 10
+  },
+  "Certificates-Vital Statistic": {
+   "budgeted_usd": 10213404.0,
+   "actual_usd": 12369416.73,
+   "variance_usd": 2156012.7300000004,
+   "variance_pct": 21.11,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Plans Examination": {
+   "budgeted_usd": 25601499.0,
+   "actual_usd": 27687846.09,
+   "variance_usd": 2086347.0899999999,
+   "variance_pct": 8.15,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "DTCH-Medicaid/TNCare thruOther": {
+   "budgeted_usd": 5135100.0,
+   "actual_usd": 7190580.420000001,
+   "variance_usd": 2055480.4200000009,
+   "variance_pct": 40.03,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "Business Tax Recording": {
+   "budgeted_usd": 4297084.0,
+   "actual_usd": 6302356.369999999,
+   "variance_usd": 2005272.3699999992,
+   "variance_pct": 46.67,
+   "comparable_line_years": 6,
+   "years_present": 5
+  },
+  "Short-term Rental Permit": {
+   "budgeted_usd": 10792400.0,
+   "actual_usd": 12757379.82,
+   "variance_usd": 1964979.8200000003,
+   "variance_pct": 18.21,
+   "comparable_line_years": 10,
+   "years_present": 10
+  },
+  "Other": {
+   "budgeted_usd": 2783278.0,
+   "actual_usd": 824008.6599999999,
+   "variance_usd": -1959269.34,
+   "variance_pct": -70.39,
+   "comparable_line_years": 34,
+   "years_present": 16
+  },
+  "Out of County Processing Fee": {
+   "budgeted_usd": 7449620.0,
+   "actual_usd": 9370523.2,
+   "variance_usd": 1920903.1999999993,
+   "variance_pct": 25.79,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Intrst-LGIP": {
+   "budgeted_usd": 499183.0,
+   "actual_usd": 2326463.21,
+   "variance_usd": 1827280.21,
+   "variance_pct": 366.05,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "Staff Services": {
+   "budgeted_usd": 6653000.0,
+   "actual_usd": 8425636.300000003,
+   "variance_usd": 1772636.3000000026,
+   "variance_pct": 26.64,
+   "comparable_line_years": 12,
+   "years_present": 12
+  },
+  "Zone Change": {
+   "budgeted_usd": 15790125.0,
+   "actual_usd": 14029020.0,
+   "variance_usd": -1761105.0,
+   "variance_pct": -11.15,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Workshop/Seminar Fees": {
+   "budgeted_usd": 5669500.0,
+   "actual_usd": 3923781.5600000005,
+   "variance_usd": -1745718.4399999995,
+   "variance_pct": -30.79,
+   "comparable_line_years": 24,
+   "years_present": 16
+  },
+  "Transfer MNPS Field Trips": {
+   "budgeted_usd": 2108342.0,
+   "actual_usd": 375106.33,
+   "variance_usd": -1733235.67,
+   "variance_pct": -82.21,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Interest Prop Tax Sold": {
+   "budgeted_usd": 15923406.0,
+   "actual_usd": 14210609.97,
+   "variance_usd": -1712796.0299999993,
+   "variance_pct": -10.76,
+   "comparable_line_years": 24,
+   "years_present": 12
+  },
+  "MARS-Medicare thru OtherPassT": {
+   "budgeted_usd": 25597100.0,
+   "actual_usd": 27298759.060000002,
+   "variance_usd": 1701659.0600000024,
+   "variance_pct": 6.65,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "Telephone": {
+   "budgeted_usd": 11028835.0,
+   "actual_usd": 9640716.5,
+   "variance_usd": -1388118.5,
+   "variance_pct": -12.59,
+   "comparable_line_years": 36,
+   "years_present": 8
+  },
+  "Transfer LOCAP reimbursement": {
+   "budgeted_usd": 115547106.0,
+   "actual_usd": 116896111.27,
+   "variance_usd": 1349005.2699999958,
+   "variance_pct": 1.17,
+   "comparable_line_years": 14,
+   "years_present": 13
+  },
+  "Prsnlty-Cllctn-pre": {
+   "budgeted_usd": 4885142.0,
+   "actual_usd": 6208765.27,
+   "variance_usd": 1323623.2699999996,
+   "variance_pct": 27.09,
+   "comparable_line_years": 91,
+   "years_present": 16
+  },
+  "MNPS Miscellaneous": {
+   "budgeted_usd": 21272467.0,
+   "actual_usd": 19967433.6,
+   "variance_usd": -1305033.3999999985,
+   "variance_pct": -6.13,
+   "comparable_line_years": 30,
+   "years_present": 16
+  },
+  "MARS-Emergency Ambulance": {
+   "budgeted_usd": 36879000.0,
+   "actual_usd": 35603834.97,
+   "variance_usd": -1275165.0300000012,
+   "variance_pct": -3.46,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "State Inspection": {
+   "budgeted_usd": 20888815.0,
+   "actual_usd": 22143738.26,
+   "variance_usd": 1254923.2600000016,
+   "variance_pct": 6.01,
+   "comparable_line_years": 23,
+   "years_present": 16
+  },
+  "Post Mortum Reimbursement": {
+   "budgeted_usd": 2683910.0,
+   "actual_usd": 3912608.9099999997,
+   "variance_usd": 1228698.9099999997,
+   "variance_pct": 45.78,
+   "comparable_line_years": 17,
+   "years_present": 16
+  },
+  "Alarm Device Permit": {
+   "budgeted_usd": 18039196.0,
+   "actual_usd": 16815072.52,
+   "variance_usd": -1224123.4800000004,
+   "variance_pct": -6.79,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Transfer Energy Plan": {
+   "budgeted_usd": 28411517.0,
+   "actual_usd": 27216188.0,
+   "variance_usd": -1195329.0,
+   "variance_pct": -4.21,
+   "comparable_line_years": 23,
+   "years_present": 16
+  },
+  "EMSM-Medicaid/TNCare thruOther": {
+   "budgeted_usd": 10012334.0,
+   "actual_usd": 8832043.82,
+   "variance_usd": -1180290.1799999997,
+   "variance_pct": -11.79,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Fire Protection": {
+   "budgeted_usd": 2409665.0,
+   "actual_usd": 1359814.85,
+   "variance_usd": -1049850.15,
+   "variance_pct": -43.57,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Gas & Fuel - City": {
+   "budgeted_usd": 224885690.0,
+   "actual_usd": 223838946.57999998,
+   "variance_usd": -1046743.4200000167,
+   "variance_pct": -0.47,
+   "comparable_line_years": 26,
+   "years_present": 16
+  },
+  "TN MNPS Ext Cont ARRA": {
+   "budgeted_usd": 3254796.0,
+   "actual_usd": 2229089.88,
+   "variance_usd": -1025706.1200000001,
+   "variance_pct": -31.51,
+   "comparable_line_years": 3,
+   "years_present": 3
+  },
+  "Transfer GSR ISF": {
+   "budgeted_usd": 990100.0,
+   "actual_usd": 1951732.31,
+   "variance_usd": 961632.31,
+   "variance_pct": 97.12,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Online Sports Betting Tax": {
+   "budgeted_usd": 3143800.0,
+   "actual_usd": 4087310.09,
+   "variance_usd": 943510.0899999999,
+   "variance_pct": 30.01,
+   "comparable_line_years": 3,
+   "years_present": 3
+  },
+  "Traffic School Fee": {
+   "budgeted_usd": 20016536.0,
+   "actual_usd": 19095964.93,
+   "variance_usd": -920571.0700000003,
+   "variance_pct": -4.6,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Prsnlty - C&M Tax Lit precee": {
+   "budgeted_usd": 6958697.0,
+   "actual_usd": 7863264.959999999,
+   "variance_usd": 904567.959999999,
+   "variance_pct": 13.0,
+   "comparable_line_years": 92,
+   "years_present": 16
+  },
+  "Plnnd Unit Dev Review": {
+   "budgeted_usd": 2722485.0,
+   "actual_usd": 3603106.98,
+   "variance_usd": 880621.98,
+   "variance_pct": 32.35,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Alc Bev Tax Apportion": {
+   "budgeted_usd": 13595475.0,
+   "actual_usd": 14459172.3,
+   "variance_usd": 863697.3000000007,
+   "variance_pct": 6.35,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Gen Services Support": {
+   "budgeted_usd": 10856100.0,
+   "actual_usd": 9993562.06,
+   "variance_usd": -862537.9399999995,
+   "variance_pct": -7.95,
+   "comparable_line_years": 43,
+   "years_present": 11
+  },
+  "Archives and Records Management": {
+   "budgeted_usd": 3775926.0,
+   "actual_usd": 2934911.75,
+   "variance_usd": -841014.25,
+   "variance_pct": -22.27,
+   "comparable_line_years": 133,
+   "years_present": 16
+  },
+  "Rent": {
+   "budgeted_usd": 30208031.0,
+   "actual_usd": 29428471.530000005,
+   "variance_usd": -779559.4699999951,
+   "variance_pct": -2.58,
+   "comparable_line_years": 54,
+   "years_present": 16
+  },
+  "Tax Summons Fee": {
+   "budgeted_usd": 1724673.0,
+   "actual_usd": 975174.74,
+   "variance_usd": -749498.26,
+   "variance_pct": -43.46,
+   "comparable_line_years": 18,
+   "years_present": 16
+  },
+  "TN Telecomm Sales Tax": {
+   "budgeted_usd": 11276900.0,
+   "actual_usd": 12025660.150000002,
+   "variance_usd": 748760.1500000022,
+   "variance_pct": 6.64,
+   "comparable_line_years": 30,
+   "years_present": 15
+  },
+  "Cost Reimbursement": {
+   "budgeted_usd": 7619534.0,
+   "actual_usd": 8362744.65,
+   "variance_usd": 743210.6500000004,
+   "variance_pct": 9.75,
+   "comparable_line_years": 26,
+   "years_present": 16
+  },
+  "RRY EMS EMSM Collections": {
+   "budgeted_usd": 1895000.0,
+   "actual_usd": 2628088.48,
+   "variance_usd": 733088.48,
+   "variance_pct": 38.69,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "TN Funded Programs": {
+   "budgeted_usd": 2438756.0,
+   "actual_usd": 1756405.95,
+   "variance_usd": -682350.05,
+   "variance_pct": -27.98,
+   "comparable_line_years": 34,
+   "years_present": 16
+  },
+  "PU - C&M Tax Lit Prior": {
+   "budgeted_usd": 902259.0,
+   "actual_usd": 223574.9,
+   "variance_usd": -678684.1,
+   "variance_pct": -75.22,
+   "comparable_line_years": 50,
+   "years_present": 10
+  },
+  "Impound/Boarding Fees": {
+   "budgeted_usd": 1763069.0,
+   "actual_usd": 1100307.06,
+   "variance_usd": -662761.94,
+   "variance_pct": -37.59,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Contribute-Group/Individual": {
+   "budgeted_usd": 8387844.0,
+   "actual_usd": 7759191.249999999,
+   "variance_usd": -628652.7500000009,
+   "variance_pct": -7.49,
+   "comparable_line_years": 45,
+   "years_present": 15
+  },
+  "Pet Registration": {
+   "budgeted_usd": 6624993.0,
+   "actual_usd": 7242019.85,
+   "variance_usd": 617026.8499999996,
+   "variance_pct": 9.31,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Federal Direct": {
+   "budgeted_usd": 1501918.0,
+   "actual_usd": 907190.76,
+   "variance_usd": -594727.24,
+   "variance_pct": -39.6,
+   "comparable_line_years": 12,
+   "years_present": 11
+  },
+  "TennCare": {
+   "budgeted_usd": 5416322.0,
+   "actual_usd": 4824630.069999999,
+   "variance_usd": -591691.9300000006,
+   "variance_pct": -10.92,
+   "comparable_line_years": 67,
+   "years_present": 16
+  },
+  "Indirect Admin Cost Recovery": {
+   "budgeted_usd": 1850200.0,
+   "actual_usd": 2440643.53,
+   "variance_usd": 590443.5299999998,
+   "variance_pct": 31.91,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Metro Courts-Fines & Costs": {
+   "budgeted_usd": 10483207.0,
+   "actual_usd": 11056487.71,
+   "variance_usd": 573280.7100000009,
+   "variance_pct": 5.47,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "GSC Probation Fees": {
+   "budgeted_usd": 8874344.0,
+   "actual_usd": 9445277.66,
+   "variance_usd": 570933.6600000001,
+   "variance_pct": 6.43,
+   "comparable_line_years": 13,
+   "years_present": 13
+  },
+  "Gain(Loss) Equip/Other": {
+   "budgeted_usd": 1282789.0,
+   "actual_usd": 1851665.25,
+   "variance_usd": 568876.25,
+   "variance_pct": 44.35,
+   "comparable_line_years": 19,
+   "years_present": 16
+  },
+  "LOCAP Reimbursement": {
+   "budgeted_usd": 35274800.0,
+   "actual_usd": 34710885.53,
+   "variance_usd": -563914.4699999988,
+   "variance_pct": -1.6,
+   "comparable_line_years": 3,
+   "years_present": 3
+  },
+  "Meter Occupancy Permit": {
+   "budgeted_usd": 1605960.0,
+   "actual_usd": 2135104.76,
+   "variance_usd": 529144.7599999998,
+   "variance_pct": 32.95,
+   "comparable_line_years": 14,
+   "years_present": 14
+  },
+  "External Source Recovery": {
+   "budgeted_usd": 1124011.0,
+   "actual_usd": 626854.84,
+   "variance_usd": -497156.16000000003,
+   "variance_pct": -44.23,
+   "comparable_line_years": 19,
+   "years_present": 15
+  },
+  "Library Fees": {
+   "budgeted_usd": 3764048.0,
+   "actual_usd": 3291481.34,
+   "variance_usd": -472566.66000000015,
+   "variance_pct": -12.55,
+   "comparable_line_years": 44,
+   "years_present": 16
+  },
+  "AlcBev Privelege Tax": {
+   "budgeted_usd": 7000635.0,
+   "actual_usd": 6533199.3100000005,
+   "variance_usd": -467435.6899999995,
+   "variance_pct": -6.68,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Facility Use Fee": {
+   "budgeted_usd": 9671675.0,
+   "actual_usd": 10115752.58,
+   "variance_usd": 444077.5800000001,
+   "variance_pct": 4.59,
+   "comparable_line_years": 35,
+   "years_present": 16
+  },
+  "Primary Clinic Fee Individua": {
+   "budgeted_usd": 2272227.0,
+   "actual_usd": 1856700.8,
+   "variance_usd": -415526.19999999995,
+   "variance_pct": -18.29,
+   "comparable_line_years": 62,
+   "years_present": 16
+  },
+  "PU-Trustee-prior": {
+   "budgeted_usd": 671926.0,
+   "actual_usd": 272175.67999999993,
+   "variance_usd": -399750.32000000007,
+   "variance_pct": -59.49,
+   "comparable_line_years": 28,
+   "years_present": 5
+  },
+  "Personalty - C&M Tax Lit Pri": {
+   "budgeted_usd": 1994101.0,
+   "actual_usd": 2384972.42,
+   "variance_usd": 390871.4199999999,
+   "variance_pct": 19.6,
+   "comparable_line_years": 93,
+   "years_present": 16
+  },
+  "Vehicle Emission Test": {
+   "budgeted_usd": 25516207.0,
+   "actual_usd": 25148268.8,
+   "variance_usd": -367938.19999999925,
+   "variance_pct": -1.44,
+   "comparable_line_years": 13,
+   "years_present": 13
+  },
+  "Medicaid/TNCAre thru State": {
+   "budgeted_usd": 2776000.0,
+   "actual_usd": 2409341.36,
+   "variance_usd": -366658.64000000013,
+   "variance_pct": -13.21,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "Hospital Authority": {
+   "budgeted_usd": 87487067.0,
+   "actual_usd": 87125163.0,
+   "variance_usd": -361904.0,
+   "variance_pct": -0.41,
+   "comparable_line_years": 17,
+   "years_present": 16
+  },
+  "Litigation Tax": {
+   "budgeted_usd": 9244829.0,
+   "actual_usd": 8893772.709999999,
+   "variance_usd": -351056.29000000097,
+   "variance_pct": -3.8,
+   "comparable_line_years": 81,
+   "years_present": 16
+  },
+  "Host Fee": {
+   "budgeted_usd": 6250000.0,
+   "actual_usd": 6596893.04,
+   "variance_usd": 346893.04000000004,
+   "variance_pct": 5.55,
+   "comparable_line_years": 10,
+   "years_present": 10
+  },
+  "PU - C&M Tax Lit preceeding": {
+   "budgeted_usd": 1661292.0,
+   "actual_usd": 1332849.21,
+   "variance_usd": -328442.79000000004,
+   "variance_pct": -19.77,
+   "comparable_line_years": 73,
+   "years_present": 15
+  },
+  "Comm Plan Amend Fees": {
+   "budgeted_usd": 720400.0,
+   "actual_usd": 400000.0,
+   "variance_usd": -320400.0,
+   "variance_pct": -44.48,
+   "comparable_line_years": 14,
+   "years_present": 14
+  },
+  "Commrcl Vhcle Whl Tx": {
+   "budgeted_usd": 49455156.0,
+   "actual_usd": 49774810.58,
+   "variance_usd": 319654.5799999982,
+   "variance_pct": 0.65,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Motor Vehicle License": {
+   "budgeted_usd": 408275801.0,
+   "actual_usd": 408578120.4,
+   "variance_usd": 302319.39999997616,
+   "variance_pct": 0.07,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Environmntl Court Pnlty": {
+   "budgeted_usd": 2039167.0,
+   "actual_usd": 2335939.8899999997,
+   "variance_usd": 296772.88999999966,
+   "variance_pct": 14.55,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Environmental Court Fine": {
+   "budgeted_usd": 545138.0,
+   "actual_usd": 836741.9400000001,
+   "variance_usd": 291603.94000000006,
+   "variance_pct": 53.49,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Concessions": {
+   "budgeted_usd": 1845826.0,
+   "actual_usd": 1560229.34,
+   "variance_usd": -285596.6599999999,
+   "variance_pct": -15.47,
+   "comparable_line_years": 132,
+   "years_present": 16
+  },
+  "Other PVH Company Certificates": {
+   "budgeted_usd": 418800.0,
+   "actual_usd": 698700.0,
+   "variance_usd": 279900.0,
+   "variance_pct": 66.83,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Fed thru Other PassThru": {
+   "budgeted_usd": 4835470.0,
+   "actual_usd": 5112408.02,
+   "variance_usd": 276938.01999999955,
+   "variance_pct": 5.73,
+   "comparable_line_years": 12,
+   "years_present": 6
+  },
+  "Mineral Servernce Tax": {
+   "budgeted_usd": 8888224.0,
+   "actual_usd": 9164743.51,
+   "variance_usd": 276519.5099999998,
+   "variance_pct": 3.11,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Valet Parking Permits": {
+   "budgeted_usd": 73900.0,
+   "actual_usd": 336738.0,
+   "variance_usd": 262838.0,
+   "variance_pct": 355.67,
+   "comparable_line_years": 14,
+   "years_present": 14
+  },
+  "Tattoo License": {
+   "budgeted_usd": 427774.0,
+   "actual_usd": 690441.61,
+   "variance_usd": 262667.61,
+   "variance_pct": 61.4,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Engineering Fee": {
+   "budgeted_usd": 490750.0,
+   "actual_usd": 738362.46,
+   "variance_usd": 247612.45999999996,
+   "variance_pct": 50.46,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "DUI Fines": {
+   "budgeted_usd": 4396733.0,
+   "actual_usd": 4623920.95,
+   "variance_usd": 227187.9500000002,
+   "variance_pct": 5.17,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Air Pollution Permit": {
+   "budgeted_usd": 2330787.0,
+   "actual_usd": 2552384.8400000003,
+   "variance_usd": 221597.84000000032,
+   "variance_pct": 9.51,
+   "comparable_line_years": 17,
+   "years_present": 16
+  },
+  "Other PVH Driver Permit": {
+   "budgeted_usd": 240700.0,
+   "actual_usd": 462170.3,
+   "variance_usd": 221470.3,
+   "variance_pct": 92.01,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Marriage License": {
+   "budgeted_usd": 908264.0,
+   "actual_usd": 1128003.68,
+   "variance_usd": 219739.67999999993,
+   "variance_pct": 24.19,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Serve Summons Cost": {
+   "budgeted_usd": 23707731.0,
+   "actual_usd": 23505583.03,
+   "variance_usd": -202147.9699999988,
+   "variance_pct": -0.85,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Finders Fee-Rtn SSI": {
+   "budgeted_usd": 1581200.0,
+   "actual_usd": 1380461.18,
+   "variance_usd": -200738.82000000007,
+   "variance_pct": -12.7,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Beer Law Violat'n Fine": {
+   "budgeted_usd": 2813900.0,
+   "actual_usd": 3013275.12,
+   "variance_usd": 199375.1200000001,
+   "variance_pct": 7.09,
+   "comparable_line_years": 17,
+   "years_present": 16
+  },
+  "Gas & Fuel - Cnty": {
+   "budgeted_usd": 122396987.0,
+   "actual_usd": 122211723.54,
+   "variance_usd": -185263.45999999344,
+   "variance_pct": -0.15,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Family Planning Fees": {
+   "budgeted_usd": 484362.0,
+   "actual_usd": 301764.55000000005,
+   "variance_usd": -182597.44999999995,
+   "variance_pct": -37.7,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Loading Zone Permits": {
+   "budgeted_usd": 154500.0,
+   "actual_usd": 333322.0,
+   "variance_usd": 178822.0,
+   "variance_pct": 115.74,
+   "comparable_line_years": 14,
+   "years_present": 14
+  },
+  "Trffc Violat'n Admn Fee": {
+   "budgeted_usd": 1170307.0,
+   "actual_usd": 992061.52,
+   "variance_usd": -178245.47999999998,
+   "variance_pct": -15.23,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Re-sale Inventory": {
+   "budgeted_usd": 254033.0,
+   "actual_usd": 431571.30000000005,
+   "variance_usd": 177538.30000000005,
+   "variance_pct": 69.89,
+   "comparable_line_years": 11,
+   "years_present": 10
+  },
+  "EMSM-Medicare thru OtherPassT": {
+   "budgeted_usd": 14347142.0,
+   "actual_usd": 14179312.28,
+   "variance_usd": -167829.72000000067,
+   "variance_pct": -1.17,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Event & Film Permit": {
+   "budgeted_usd": 1006508.0,
+   "actual_usd": 842620.53,
+   "variance_usd": -163887.46999999997,
+   "variance_pct": -16.28,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Courthouse Security Litig Tax": {
+   "budgeted_usd": 15388690.0,
+   "actual_usd": 15544437.59,
+   "variance_usd": 155747.58999999985,
+   "variance_pct": 1.01,
+   "comparable_line_years": 96,
+   "years_present": 16
+  },
+  "ECD": {
+   "budgeted_usd": 8197847.0,
+   "actual_usd": 8046401.76,
+   "variance_usd": -151445.24000000022,
+   "variance_pct": -1.85,
+   "comparable_line_years": 20,
+   "years_present": 16
+  },
+  "Misc. Rebates": {
+   "budgeted_usd": 150000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -150000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "Inmate Board": {
+   "budgeted_usd": 419778.0,
+   "actual_usd": 279334.0,
+   "variance_usd": -140444.0,
+   "variance_pct": -33.46,
+   "comparable_line_years": 13,
+   "years_present": 13
+  },
+  "Fire Watch Fees": {
+   "budgeted_usd": 215375.0,
+   "actual_usd": 351213.45,
+   "variance_usd": 135838.45,
+   "variance_pct": 63.07,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "Ent Transp Conv & Necessity Fee": {
+   "budgeted_usd": 250000.0,
+   "actual_usd": 385625.0,
+   "variance_usd": 135625.0,
+   "variance_pct": 54.25,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "BTC Prescription Co-Pymts": {
+   "budgeted_usd": 317102.0,
+   "actual_usd": 449629.12,
+   "variance_usd": 132527.12,
+   "variance_pct": 41.79,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Traffic Violation Fine": {
+   "budgeted_usd": 43093087.0,
+   "actual_usd": 42970846.86,
+   "variance_usd": -122240.1400000006,
+   "variance_pct": -0.28,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Appeals-Codes": {
+   "budgeted_usd": 4500742.0,
+   "actual_usd": 4384707.109999999,
+   "variance_usd": -116034.8900000006,
+   "variance_pct": -2.58,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Tax summoms fee-personaly": {
+   "budgeted_usd": 215637.0,
+   "actual_usd": 101415.86000000002,
+   "variance_usd": -114221.13999999998,
+   "variance_pct": -52.97,
+   "comparable_line_years": 18,
+   "years_present": 16
+  },
+  "Other TN Gov't Agencies": {
+   "budgeted_usd": 1822031.0,
+   "actual_usd": 1708326.1600000001,
+   "variance_usd": -113704.83999999985,
+   "variance_pct": -6.24,
+   "comparable_line_years": 25,
+   "years_present": 15
+  },
+  "MARS-Medicaid/TNCare thruState": {
+   "budgeted_usd": 6736000.0,
+   "actual_usd": 6624494.25,
+   "variance_usd": -111505.75,
+   "variance_pct": -1.66,
+   "comparable_line_years": 4,
+   "years_present": 4
+  },
+  "Driver's License Reinst Fee": {
+   "budgeted_usd": 8401065.0,
+   "actual_usd": 8294273.0,
+   "variance_usd": -106792.0,
+   "variance_pct": -1.27,
+   "comparable_line_years": 10,
+   "years_present": 10
+  },
+  "Sidewalk Waiver Reviews": {
+   "budgeted_usd": 295000.0,
+   "actual_usd": 191235.0,
+   "variance_usd": -103765.0,
+   "variance_pct": -35.17,
+   "comparable_line_years": 4,
+   "years_present": 4
+  },
+  "Foreign Trade Zone": {
+   "budgeted_usd": 567700.0,
+   "actual_usd": 669499.94,
+   "variance_usd": 101799.93999999994,
+   "variance_pct": 17.93,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "Legal Services": {
+   "budgeted_usd": 559486.0,
+   "actual_usd": 458847.1,
+   "variance_usd": -100638.90000000002,
+   "variance_pct": -17.99,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Vending": {
+   "budgeted_usd": 290655.0,
+   "actual_usd": 190658.65000000002,
+   "variance_usd": -99996.34999999998,
+   "variance_pct": -34.4,
+   "comparable_line_years": 9,
+   "years_present": 7
+  },
+  "Pre-Trial Release Service": {
+   "budgeted_usd": 935315.0,
+   "actual_usd": 835907.26,
+   "variance_usd": -99407.73999999999,
+   "variance_pct": -10.63,
+   "comparable_line_years": 10,
+   "years_present": 9
+  },
+  "Insurance Recovery": {
+   "budgeted_usd": 543907.0,
+   "actual_usd": 447534.58999999997,
+   "variance_usd": -96372.41000000003,
+   "variance_pct": -17.72,
+   "comparable_line_years": 7,
+   "years_present": 3
+  },
+  "Immunization Fee": {
+   "budgeted_usd": 195850.0,
+   "actual_usd": 102379.18,
+   "variance_usd": -93470.82,
+   "variance_pct": -47.73,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "Indigent Defendant Cost": {
+   "budgeted_usd": 2090897.0,
+   "actual_usd": 1999090.2199999997,
+   "variance_usd": -91806.78000000026,
+   "variance_pct": -4.39,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Beer Permit": {
+   "budgeted_usd": 1624650.0,
+   "actual_usd": 1715066.27,
+   "variance_usd": 90416.27000000002,
+   "variance_pct": 5.57,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Background Check": {
+   "budgeted_usd": 371539.0,
+   "actual_usd": 283693.53,
+   "variance_usd": -87845.46999999997,
+   "variance_pct": -23.64,
+   "comparable_line_years": 25,
+   "years_present": 16
+  },
+  "Premium Prop Tax Sold": {
+   "budgeted_usd": 16412416.0,
+   "actual_usd": 16324981.5,
+   "variance_usd": -87434.5,
+   "variance_pct": -0.53,
+   "comparable_line_years": 24,
+   "years_present": 12
+  },
+  "TN Beer Tax Allocation": {
+   "budgeted_usd": 3771158.0,
+   "actual_usd": 3685068.6,
+   "variance_usd": -86089.3999999999,
+   "variance_pct": -2.28,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Personalty-Trustee-prior": {
+   "budgeted_usd": 1975891.0,
+   "actual_usd": 2052903.99,
+   "variance_usd": 77012.98999999999,
+   "variance_pct": 3.9,
+   "comparable_line_years": 73,
+   "years_present": 13
+  },
+  "Lobbyist Registration": {
+   "budgeted_usd": 170059.0,
+   "actual_usd": 246526.5,
+   "variance_usd": 76467.5,
+   "variance_pct": 44.97,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Wrecker Permit": {
+   "budgeted_usd": 127220.0,
+   "actual_usd": 203020.9,
+   "variance_usd": 75800.9,
+   "variance_pct": 59.58,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Ent Transp Permit Fee": {
+   "budgeted_usd": 85000.0,
+   "actual_usd": 10350.0,
+   "variance_usd": -74650.0,
+   "variance_pct": -87.82,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "Civil Fines": {
+   "budgeted_usd": 240020.0,
+   "actual_usd": 167466.0,
+   "variance_usd": -72554.0,
+   "variance_pct": -30.23,
+   "comparable_line_years": 15,
+   "years_present": 13
+  },
+  "CCC Probation Fees": {
+   "budgeted_usd": 1520021.0,
+   "actual_usd": 1589628.4599999997,
+   "variance_usd": 69607.45999999973,
+   "variance_pct": 4.58,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Sale Of Miscellaneous Items": {
+   "budgeted_usd": 66000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -66000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "PU-Collections-pre": {
+   "budgeted_usd": 1035175.0,
+   "actual_usd": 970718.21,
+   "variance_usd": -64456.79000000004,
+   "variance_pct": -6.23,
+   "comparable_line_years": 42,
+   "years_present": 8
+  },
+  "Transfer MNPS Fmly Rsc Ct": {
+   "budgeted_usd": 96658.0,
+   "actual_usd": 32258.0,
+   "variance_usd": -64400.0,
+   "variance_pct": -66.63,
+   "comparable_line_years": 3,
+   "years_present": 3
+  },
+  "Jail Construc/Upgrad Litigat": {
+   "budgeted_usd": 5239549.0,
+   "actual_usd": 5303711.680000001,
+   "variance_usd": 64162.68000000063,
+   "variance_pct": 1.22,
+   "comparable_line_years": 20,
+   "years_present": 16
+  },
+  "Garbage & Junk": {
+   "budgeted_usd": 475224.0,
+   "actual_usd": 411089.95,
+   "variance_usd": -64134.04999999999,
+   "variance_pct": -13.5,
+   "comparable_line_years": 31,
+   "years_present": 16
+  },
+  "Subdivision Review Fee": {
+   "budgeted_usd": 4995745.0,
+   "actual_usd": 5057173.97,
+   "variance_usd": 61428.96999999974,
+   "variance_pct": 1.23,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Beer Permit Priv Tax": {
+   "budgeted_usd": 3025574.0,
+   "actual_usd": 3086671.13,
+   "variance_usd": 61097.12999999989,
+   "variance_pct": 2.02,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "EMSM-Medicaid/TNCAre thruState": {
+   "budgeted_usd": 78541.0,
+   "actual_usd": 18022.65,
+   "variance_usd": -60518.35,
+   "variance_pct": -77.05,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "Small City Election": {
+   "budgeted_usd": 83873.0,
+   "actual_usd": 24992.550000000003,
+   "variance_usd": -58880.45,
+   "variance_pct": -70.2,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Drug Screening Fine": {
+   "budgeted_usd": 185298.0,
+   "actual_usd": 240201.90000000002,
+   "variance_usd": 54903.90000000002,
+   "variance_pct": 29.63,
+   "comparable_line_years": 11,
+   "years_present": 7
+  },
+  "Real-C & M-pre": {
+   "budgeted_usd": 9441539.0,
+   "actual_usd": 9389036.219999999,
+   "variance_usd": -52502.78000000119,
+   "variance_pct": -0.56,
+   "comparable_line_years": 67,
+   "years_present": 13
+  },
+  "Fed thru State PassThru": {
+   "budgeted_usd": 6905437.0,
+   "actual_usd": 6853660.58,
+   "variance_usd": -51776.419999999925,
+   "variance_pct": -0.75,
+   "comparable_line_years": 24,
+   "years_present": 12
+  },
+  "Taxicab Driver Permit": {
+   "budgeted_usd": 542035.0,
+   "actual_usd": 593360.2,
+   "variance_usd": 51325.19999999995,
+   "variance_pct": 9.47,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Metro Legal Services": {
+   "budgeted_usd": 7372200.0,
+   "actual_usd": 7324200.0,
+   "variance_usd": -48000.0,
+   "variance_pct": -0.65,
+   "comparable_line_years": 18,
+   "years_present": 3
+  },
+  "State Inspection-Summer Food": {
+   "budgeted_usd": 103800.0,
+   "actual_usd": 56370.0,
+   "variance_usd": -47430.0,
+   "variance_pct": -45.69,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Elctrnic Monitor Prog": {
+   "budgeted_usd": 211487.0,
+   "actual_usd": 164441.53,
+   "variance_usd": -47045.47,
+   "variance_pct": -22.25,
+   "comparable_line_years": 4,
+   "years_present": 4
+  },
+  "ADPI-Emergency Ambulance": {
+   "budgeted_usd": 3621534.0,
+   "actual_usd": 3667440.38,
+   "variance_usd": 45906.37999999989,
+   "variance_pct": 1.27,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "Courtroom Security Enhanc Fee": {
+   "budgeted_usd": 631237.0,
+   "actual_usd": 676754.35,
+   "variance_usd": 45517.34999999998,
+   "variance_pct": 7.21,
+   "comparable_line_years": 32,
+   "years_present": 16
+  },
+  "Admissions": {
+   "budgeted_usd": 67243788.0,
+   "actual_usd": 67198390.63,
+   "variance_usd": -45397.37000000477,
+   "variance_pct": -0.07,
+   "comparable_line_years": 72,
+   "years_present": 16
+  },
+  "Jury Lunch Reimbursement": {
+   "budgeted_usd": 136512.0,
+   "actual_usd": 92419.34,
+   "variance_usd": -44092.66,
+   "variance_pct": -32.3,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "Landlord Registration Fees": {
+   "budgeted_usd": 933730.0,
+   "actual_usd": 976487.45,
+   "variance_usd": 42757.44999999995,
+   "variance_pct": 4.58,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Pedi Vehicle License": {
+   "budgeted_usd": 39900.0,
+   "actual_usd": 79115.0,
+   "variance_usd": 39215.0,
+   "variance_pct": 98.28,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "Medical Reports": {
+   "budgeted_usd": 82988.0,
+   "actual_usd": 44664.3,
+   "variance_usd": -38323.7,
+   "variance_pct": -46.18,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Small Wireless Facility Fee": {
+   "budgeted_usd": 259600.0,
+   "actual_usd": 221387.35,
+   "variance_usd": -38212.649999999994,
+   "variance_pct": -14.72,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Inmate Processing Fees": {
+   "budgeted_usd": 1554599.0,
+   "actual_usd": 1592626.87,
+   "variance_usd": 38027.87000000011,
+   "variance_pct": 2.45,
+   "comparable_line_years": 13,
+   "years_present": 13
+  },
+  "RRY EMS ADPI Collections": {
+   "budgeted_usd": 341786.0,
+   "actual_usd": 304286.05,
+   "variance_usd": -37499.95000000001,
+   "variance_pct": -10.97,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "Fees for Service": {
+   "budgeted_usd": 392000.0,
+   "actual_usd": 425720.20999999996,
+   "variance_usd": 33720.20999999996,
+   "variance_pct": 8.6,
+   "comparable_line_years": 4,
+   "years_present": 4
+  },
+  "Spec Police Commiss'n": {
+   "budgeted_usd": 239685.0,
+   "actual_usd": 207280.0,
+   "variance_usd": -32405.0,
+   "variance_pct": -13.52,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Fantasy Sports Tax": {
+   "budgeted_usd": 52300.0,
+   "actual_usd": 81618.33,
+   "variance_usd": 29318.33,
+   "variance_pct": 56.06,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "Prmry Clnc-Insurance": {
+   "budgeted_usd": 81693.0,
+   "actual_usd": 52438.46,
+   "variance_usd": -29254.54,
+   "variance_pct": -35.81,
+   "comparable_line_years": 27,
+   "years_present": 16
+  },
+  "Supervision Fees": {
+   "budgeted_usd": 1784737.0,
+   "actual_usd": 1755648.48,
+   "variance_usd": -29088.52000000002,
+   "variance_pct": -1.63,
+   "comparable_line_years": 13,
+   "years_present": 13
+  },
+  "Low Speed Vehicle Permit": {
+   "budgeted_usd": 19300.0,
+   "actual_usd": 48100.0,
+   "variance_usd": 28800.0,
+   "variance_pct": 149.22,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "Litigation Tax GSC Judges": {
+   "budgeted_usd": 664800.0,
+   "actual_usd": 692542.28,
+   "variance_usd": 27742.280000000028,
+   "variance_pct": 4.17,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "Return Prisoners Cost": {
+   "budgeted_usd": 25538.0,
+   "actual_usd": 53005.52,
+   "variance_usd": 27467.519999999997,
+   "variance_pct": 107.56,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "St & Alley Map Amend": {
+   "budgeted_usd": 146450.0,
+   "actual_usd": 173852.0,
+   "variance_usd": 27402.0,
+   "variance_pct": 18.71,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "TN MNPS Extended Contract": {
+   "budgeted_usd": 2132712.0,
+   "actual_usd": 2105896.15,
+   "variance_usd": -26815.850000000093,
+   "variance_pct": -1.26,
+   "comparable_line_years": 4,
+   "years_present": 4
+  },
+  "Codes Offender School Fee": {
+   "budgeted_usd": 32600.0,
+   "actual_usd": 6850.0,
+   "variance_usd": -25750.0,
+   "variance_pct": -78.99,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Permit Plan Review Fee": {
+   "budgeted_usd": 43655.0,
+   "actual_usd": 18020.0,
+   "variance_usd": -25635.0,
+   "variance_pct": -58.72,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "Shared Urban Mobility D": {
+   "budgeted_usd": 1135800.0,
+   "actual_usd": 1112133.0,
+   "variance_usd": -23667.0,
+   "variance_pct": -2.08,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "DUI Program": {
+   "budgeted_usd": 494487.0,
+   "actual_usd": 517982.49,
+   "variance_usd": 23495.48999999999,
+   "variance_pct": 4.75,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Low Speed Vehicle License": {
+   "budgeted_usd": 48100.0,
+   "actual_usd": 24850.0,
+   "variance_usd": -23250.0,
+   "variance_pct": -48.34,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "RRY Emergency Ambulance": {
+   "budgeted_usd": 22900.0,
+   "actual_usd": 0.0,
+   "variance_usd": -22900.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Home School Penalty": {
+   "budgeted_usd": 30780.0,
+   "actual_usd": 9402.0,
+   "variance_usd": -21378.0,
+   "variance_pct": -69.45,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Pedi Vehicle Permit": {
+   "budgeted_usd": 16200.0,
+   "actual_usd": 36040.0,
+   "variance_usd": 19840.0,
+   "variance_pct": 122.47,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "Horse-Drawn Carriage License": {
+   "budgeted_usd": 34775.0,
+   "actual_usd": 54116.0,
+   "variance_usd": 19341.0,
+   "variance_pct": 55.62,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Emrgncy Wrckr License": {
+   "budgeted_usd": 286750.0,
+   "actual_usd": 305930.0,
+   "variance_usd": 19180.0,
+   "variance_pct": 6.69,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Telephone-Non Metro": {
+   "budgeted_usd": 20500.0,
+   "actual_usd": 38128.990000000005,
+   "variance_usd": 17628.990000000005,
+   "variance_pct": 86.0,
+   "comparable_line_years": 4,
+   "years_present": 4
+  },
+  "Offender Program Income": {
+   "budgeted_usd": 23200.0,
+   "actual_usd": 6015.0,
+   "variance_usd": -17185.0,
+   "variance_pct": -74.07,
+   "comparable_line_years": 14,
+   "years_present": 14
+  },
+  "GED Testing": {
+   "budgeted_usd": 51367.0,
+   "actual_usd": 34547.0,
+   "variance_usd": -16820.0,
+   "variance_pct": -32.74,
+   "comparable_line_years": 8,
+   "years_present": 8
+  },
+  "Gas Inspection Fees": {
+   "budgeted_usd": 21457305.0,
+   "actual_usd": 21473470.259999998,
+   "variance_usd": 16165.259999997914,
+   "variance_pct": 0.08,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Voter Registration Lists": {
+   "budgeted_usd": 41895.0,
+   "actual_usd": 58026.47,
+   "variance_usd": 16131.470000000001,
+   "variance_pct": 38.5,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "MDHA": {
+   "budgeted_usd": 28204.0,
+   "actual_usd": 13104.0,
+   "variance_usd": -15100.0,
+   "variance_pct": -53.54,
+   "comparable_line_years": 5,
+   "years_present": 4
+  },
+  "Medical Co-Pay": {
+   "budgeted_usd": 319963.0,
+   "actual_usd": 305440.24,
+   "variance_usd": -14522.76000000001,
+   "variance_pct": -4.54,
+   "comparable_line_years": 13,
+   "years_present": 13
+  },
+  "Helping Schools License": {
+   "budgeted_usd": 69066.0,
+   "actual_usd": 54723.479999999996,
+   "variance_usd": -14342.520000000004,
+   "variance_pct": -20.77,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Court Clerks-Fines & Costs": {
+   "budgeted_usd": 5312329.0,
+   "actual_usd": 5298925.59,
+   "variance_usd": -13403.410000000149,
+   "variance_pct": -0.25,
+   "comparable_line_years": 33,
+   "years_present": 16
+  },
+  "Sale-Confiscated Prop": {
+   "budgeted_usd": 56600.0,
+   "actual_usd": 44183.58,
+   "variance_usd": -12416.419999999998,
+   "variance_pct": -21.94,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "Federal Medicare": {
+   "budgeted_usd": 12000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -12000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 4,
+   "years_present": 4
+  },
+  "Tattoo Parlors-Civil Fine": {
+   "budgeted_usd": 15354.0,
+   "actual_usd": 27213.96,
+   "variance_usd": 11859.96,
+   "variance_pct": 77.24,
+   "comparable_line_years": 14,
+   "years_present": 14
+  },
+  "Dance Permit": {
+   "budgeted_usd": 287000.0,
+   "actual_usd": 298691.97,
+   "variance_usd": 11691.969999999972,
+   "variance_pct": 4.07,
+   "comparable_line_years": 8,
+   "years_present": 8
+  },
+  "Transfer MNPS Activity Funds": {
+   "budgeted_usd": 374827.0,
+   "actual_usd": 385779.84,
+   "variance_usd": 10952.840000000026,
+   "variance_pct": 2.92,
+   "comparable_line_years": 4,
+   "years_present": 4
+  },
+  "MTA": {
+   "budgeted_usd": 1560300.0,
+   "actual_usd": 1570837.0,
+   "variance_usd": 10537.0,
+   "variance_pct": 0.68,
+   "comparable_line_years": 17,
+   "years_present": 16
+  },
+  "Taxicab License": {
+   "budgeted_usd": 2730025.0,
+   "actual_usd": 2738905.0,
+   "variance_usd": 8880.0,
+   "variance_pct": 0.33,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Police Investigation Fee": {
+   "budgeted_usd": 62356.0,
+   "actual_usd": 71010.61000000002,
+   "variance_usd": 8654.610000000015,
+   "variance_pct": 13.88,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Video": {
+   "budgeted_usd": 84000.0,
+   "actual_usd": 75370.93,
+   "variance_usd": -8629.070000000007,
+   "variance_pct": -10.27,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "Juvenile Inmate Board": {
+   "budgeted_usd": 11150.0,
+   "actual_usd": 2650.0,
+   "variance_usd": -8500.0,
+   "variance_pct": -76.23,
+   "comparable_line_years": 4,
+   "years_present": 4
+  },
+  "Pet Dogs Outdoor Dining Permit": {
+   "budgeted_usd": 8200.0,
+   "actual_usd": 16350.0,
+   "variance_usd": 8150.0,
+   "variance_pct": 99.39,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "Permitted Solicitor Badge Fee": {
+   "budgeted_usd": 14500.0,
+   "actual_usd": 22057.0,
+   "variance_usd": 7557.0,
+   "variance_pct": 52.12,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "Court Ordered Restitutions": {
+   "budgeted_usd": 20222.0,
+   "actual_usd": 12738.71,
+   "variance_usd": -7483.290000000001,
+   "variance_pct": -37.01,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "E911": {
+   "budgeted_usd": 58600.0,
+   "actual_usd": 51450.0,
+   "variance_usd": -7150.0,
+   "variance_pct": -12.2,
+   "comparable_line_years": 12,
+   "years_present": 12
+  },
+  "Title V Penalties": {
+   "budgeted_usd": 51150.0,
+   "actual_usd": 58160.0,
+   "variance_usd": 7010.0,
+   "variance_pct": 13.7,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "Ent Transp Background Check Fee": {
+   "budgeted_usd": 9100.0,
+   "actual_usd": 2200.0,
+   "variance_usd": -6900.0,
+   "variance_pct": -75.82,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "Fees-BBD Training": {
+   "budgeted_usd": 800.0,
+   "actual_usd": 6900.0,
+   "variance_usd": 6100.0,
+   "variance_pct": 762.5,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "Chicken Permit": {
+   "budgeted_usd": 79800.0,
+   "actual_usd": 85471.0,
+   "variance_usd": 5671.0,
+   "variance_pct": 7.11,
+   "comparable_line_years": 13,
+   "years_present": 13
+  },
+  "Smart Zone Parking Fees": {
+   "budgeted_usd": 5000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -5000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Dumping": {
+   "budgeted_usd": 16420.0,
+   "actual_usd": 21235.0,
+   "variance_usd": 4815.0,
+   "variance_pct": 29.32,
+   "comparable_line_years": 13,
+   "years_present": 13
+  },
+  "Ent Transp App Fee": {
+   "budgeted_usd": 36200.0,
+   "actual_usd": 40700.0,
+   "variance_usd": 4500.0,
+   "variance_pct": 12.43,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "Other PVH Vehicle Permit": {
+   "budgeted_usd": 80200.0,
+   "actual_usd": 75990.0,
+   "variance_usd": -4210.0,
+   "variance_pct": -5.25,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Pre-Trial Diversion Cost": {
+   "budgeted_usd": 14585.0,
+   "actual_usd": 18231.52,
+   "variance_usd": 3646.5200000000004,
+   "variance_pct": 25.0,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Special Priv License": {
+   "budgeted_usd": 87239.0,
+   "actual_usd": 83693.6,
+   "variance_usd": -3545.399999999994,
+   "variance_pct": -4.06,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Breath Alc Conc Test Fee": {
+   "budgeted_usd": 88724.0,
+   "actual_usd": 85184.04000000001,
+   "variance_usd": -3539.959999999992,
+   "variance_pct": -3.99,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Alarm Appeal": {
+   "budgeted_usd": 9025.0,
+   "actual_usd": 5550.0,
+   "variance_usd": -3475.0,
+   "variance_pct": -38.5,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "House Mover Escort Srv": {
+   "budgeted_usd": 9513.0,
+   "actual_usd": 6207.21,
+   "variance_usd": -3305.79,
+   "variance_pct": -34.75,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "After Hours Permit": {
+   "budgeted_usd": 3700.0,
+   "actual_usd": 450.0,
+   "variance_usd": -3250.0,
+   "variance_pct": -87.84,
+   "comparable_line_years": 5,
+   "years_present": 5
+  },
+  "Build Permit Data": {
+   "budgeted_usd": 4123.0,
+   "actual_usd": 1225.5500000000002,
+   "variance_usd": -2897.45,
+   "variance_pct": -70.28,
+   "comparable_line_years": 12,
+   "years_present": 12
+  },
+  "Residential Permit Parking": {
+   "budgeted_usd": 50800.0,
+   "actual_usd": 47916.0,
+   "variance_usd": -2884.0,
+   "variance_pct": -5.68,
+   "comparable_line_years": 14,
+   "years_present": 14
+  },
+  "FHA-VA Inspection": {
+   "budgeted_usd": 3210.0,
+   "actual_usd": 416.0,
+   "variance_usd": -2794.0,
+   "variance_pct": -87.04,
+   "comparable_line_years": 12,
+   "years_present": 12
+  },
+  "Plans & Specifications": {
+   "budgeted_usd": 3400.0,
+   "actual_usd": 1200.0,
+   "variance_usd": -2200.0,
+   "variance_pct": -64.71,
+   "comparable_line_years": 3,
+   "years_present": 3
+  },
+  "Green Parking Permit": {
+   "budgeted_usd": 7600.0,
+   "actual_usd": 5602.48,
+   "variance_usd": -1997.5200000000004,
+   "variance_pct": -26.28,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "BBD Pre-inspection Fees": {
+   "budgeted_usd": 2000.0,
+   "actual_usd": 3800.0,
+   "variance_usd": 1800.0,
+   "variance_pct": 90.0,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "Commercial Solicitation Permit": {
+   "budgeted_usd": 4900.0,
+   "actual_usd": 6680.0,
+   "variance_usd": 1780.0,
+   "variance_pct": 36.33,
+   "comparable_line_years": 9,
+   "years_present": 9
+  },
+  "Victims Assistance Assessment": {
+   "budgeted_usd": 119387.0,
+   "actual_usd": 121080.14,
+   "variance_usd": 1693.1399999999994,
+   "variance_pct": 1.42,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Emergency Ambulance SEU": {
+   "budgeted_usd": 3620.0,
+   "actual_usd": 5202.13,
+   "variance_usd": 1582.13,
+   "variance_pct": 43.71,
+   "comparable_line_years": 3,
+   "years_present": 3
+  },
+  "Code Books": {
+   "budgeted_usd": 1862.0,
+   "actual_usd": 495.0,
+   "variance_usd": -1367.0,
+   "variance_pct": -73.42,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Maps": {
+   "budgeted_usd": 6178.0,
+   "actual_usd": 4825.35,
+   "variance_usd": -1352.6499999999996,
+   "variance_pct": -21.89,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Staff Expense Reimbursement": {
+   "budgeted_usd": 3600.0,
+   "actual_usd": 2411.15,
+   "variance_usd": -1188.85,
+   "variance_pct": -33.02,
+   "comparable_line_years": 3,
+   "years_present": 3
+  },
+  "Liquid Nutrition Program": {
+   "budgeted_usd": 142943.0,
+   "actual_usd": 141763.5,
+   "variance_usd": -1179.5,
+   "variance_pct": -0.83,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Adult Entertainment Lic": {
+   "budgeted_usd": 548793.0,
+   "actual_usd": 547805.61,
+   "variance_usd": -987.390000000014,
+   "variance_pct": -0.18,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Swimming Pool Permit": {
+   "budgeted_usd": 14500.0,
+   "actual_usd": 13700.0,
+   "variance_usd": -800.0,
+   "variance_pct": -5.52,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "Booting Service License": {
+   "budgeted_usd": 92190.0,
+   "actual_usd": 92963.07,
+   "variance_usd": 773.070000000007,
+   "variance_pct": 0.84,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Advertising & Promotion": {
+   "budgeted_usd": 16768.0,
+   "actual_usd": 17256.0,
+   "variance_usd": 488.0,
+   "variance_pct": 2.91,
+   "comparable_line_years": 3,
+   "years_present": 3
+  },
+  "Impact Demo Prog Fee": {
+   "budgeted_usd": 2198.0,
+   "actual_usd": 1733.89,
+   "variance_usd": -464.1099999999999,
+   "variance_pct": -21.12,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Gen Wrecker License": {
+   "budgeted_usd": 184065.0,
+   "actual_usd": 183650.07,
+   "variance_usd": -414.929999999993,
+   "variance_pct": -0.23,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "BBD Retail Liquor Measurement Fee": {
+   "budgeted_usd": 600.0,
+   "actual_usd": 1000.0,
+   "variance_usd": 400.0,
+   "variance_pct": 66.67,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "Cash Contributions": {
+   "budgeted_usd": 1600.0,
+   "actual_usd": 1259.09,
+   "variance_usd": -340.9100000000001,
+   "variance_pct": -21.31,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Transfer MNPS Travel": {
+   "budgeted_usd": 200.0,
+   "actual_usd": 0.0,
+   "variance_usd": -200.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Game/Fish Violation Fine": {
+   "budgeted_usd": 27286.0,
+   "actual_usd": 27485.46,
+   "variance_usd": 199.45999999999913,
+   "variance_pct": 0.73,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Vacant Lot Legal Fees": {
+   "budgeted_usd": 418.0,
+   "actual_usd": 245.22,
+   "variance_usd": -172.78,
+   "variance_pct": -41.33,
+   "comparable_line_years": 3,
+   "years_present": 3
+  },
+  "Return Check Fee": {
+   "budgeted_usd": 1240.0,
+   "actual_usd": 1350.0,
+   "variance_usd": 110.0,
+   "variance_pct": 8.87,
+   "comparable_line_years": 7,
+   "years_present": 6
+  },
+  "Pawnbroker License": {
+   "budgeted_usd": 1548.0,
+   "actual_usd": 1622.4699999999998,
+   "variance_usd": 74.4699999999998,
+   "variance_pct": 4.81,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Video Production": {
+   "budgeted_usd": 950.0,
+   "actual_usd": 915.47,
+   "variance_usd": -34.52999999999997,
+   "variance_pct": -3.63,
+   "comparable_line_years": 7,
+   "years_present": 7
+  },
+  "Arborist License": {
+   "budgeted_usd": 1900.0,
+   "actual_usd": 1875.0,
+   "variance_usd": -25.0,
+   "variance_pct": -1.32,
+   "comparable_line_years": 15,
+   "years_present": 15
+  },
+  "Expungement Fee 40-32-101g": {
+   "budgeted_usd": 7100.0,
+   "actual_usd": 7109.77,
+   "variance_usd": 9.770000000000437,
+   "variance_pct": 0.14,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Interest-MIP": {
+   "budgeted_usd": 90797.0,
+   "actual_usd": 90797.82,
+   "variance_usd": 0.8200000000069849,
+   "variance_pct": 0.0,
+   "comparable_line_years": 3,
+   "years_present": 1
+  },
+  "ADPI-Medicare thru OtherPassT": {
+   "budgeted_usd": 3040339.0,
+   "actual_usd": 3040338.54,
+   "variance_usd": -0.4599999999627471,
+   "variance_pct": -0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Unclaimed Property": {
+   "budgeted_usd": 92031.0,
+   "actual_usd": 92030.67,
+   "variance_usd": -0.33000000000174623,
+   "variance_pct": -0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "ADPI-Medicaid/TNCAre thruStat": {
+   "budgeted_usd": 8507.0,
+   "actual_usd": 8506.68,
+   "variance_usd": -0.31999999999970896,
+   "variance_pct": -0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Litigation Settlement": {
+   "budgeted_usd": 1639.0,
+   "actual_usd": 1638.7,
+   "variance_usd": -0.2999999999999545,
+   "variance_pct": -0.02,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "TN Telecommuncat'n Sales Tax": {
+   "budgeted_usd": 96718.0,
+   "actual_usd": 96717.70999999999,
+   "variance_usd": -0.2900000000081491,
+   "variance_pct": -0.0,
+   "comparable_line_years": 2,
+   "years_present": 1
+  },
+  "Agency Collections - CCC": {
+   "budgeted_usd": 19.0,
+   "actual_usd": 18.75,
+   "variance_usd": -0.25,
+   "variance_pct": -1.32,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Intrst-MIP": {
+   "budgeted_usd": 36625.0,
+   "actual_usd": 36625.25,
+   "variance_usd": 0.25,
+   "variance_pct": 0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "ADPI-Medicaid/TNCare thruOthe": {
+   "budgeted_usd": 1095763.0,
+   "actual_usd": 1095762.78,
+   "variance_usd": -0.21999999997206032,
+   "variance_pct": -0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Vcnt Lot Cleanup Prog": {
+   "budgeted_usd": 10141.0,
+   "actual_usd": 10141.2,
+   "variance_usd": 0.2000000000007276,
+   "variance_pct": 0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "PAS Emergency Ambulance": {
+   "budgeted_usd": 5170.0,
+   "actual_usd": 5170.18,
+   "variance_usd": 0.18000000000029104,
+   "variance_pct": 0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Premium on Bonds": {
+   "budgeted_usd": 18244966.0,
+   "actual_usd": 18244966.15,
+   "variance_usd": 0.14999999850988388,
+   "variance_pct": 0.0,
+   "comparable_line_years": 3,
+   "years_present": 1
+  },
+  "PAS EMS ADPI Collections": {
+   "budgeted_usd": 2226.0,
+   "actual_usd": 2225.89,
+   "variance_usd": -0.11000000000012733,
+   "variance_pct": -0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Non-Participant Meals": {
+   "budgeted_usd": 120.0,
+   "actual_usd": 119.96,
+   "variance_usd": -0.04000000000000625,
+   "variance_pct": -0.03,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Bond Proceeds": {
+   "budgeted_usd": 189895243.0,
+   "actual_usd": 189895243.04,
+   "variance_usd": 0.03999999165534973,
+   "variance_pct": 0.0,
+   "comparable_line_years": 3,
+   "years_present": 1
+  },
+  "Intrst-Savings": {
+   "budgeted_usd": 13325.0,
+   "actual_usd": 13324.99,
+   "variance_usd": -0.010000000000218279,
+   "variance_pct": -0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Confiscated Cash": {
+   "budgeted_usd": 31.0,
+   "actual_usd": 31.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Fees-HR Training": {
+   "budgeted_usd": 765.0,
+   "actual_usd": 765.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "GNRC Transportation": {
+   "budgeted_usd": 420000.0,
+   "actual_usd": 420000.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 6,
+   "years_present": 6
+  },
+  "Other Gov't Agencies": {
+   "budgeted_usd": 5500000.0,
+   "actual_usd": 5500000.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "TN ARRA Basic Educ Prog": {
+   "budgeted_usd": 25624907.0,
+   "actual_usd": 25624907.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 2,
+   "years_present": 2
+  },
+  "Transfer HOT Arts Commission": {
+   "budgeted_usd": 100000.0,
+   "actual_usd": 100000.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Transfer HOT Historical Comm": {
+   "budgeted_usd": 25000.0,
+   "actual_usd": 25000.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Transfer Legal Services": {
+   "budgeted_usd": 31979800.0,
+   "actual_usd": 31979800.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 78,
+   "years_present": 13
+  },
+  "Transfer MNPS Programs": {
+   "budgeted_usd": 360.0,
+   "actual_usd": 360.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 1,
+   "years_present": 1
+  },
+  "Transfer Police Service": {
+   "budgeted_usd": 7696000.0,
+   "actual_usd": 7696000.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 16,
+   "years_present": 16
+  },
+  "Transfer Stadium Debt": {
+   "budgeted_usd": 48000000.0,
+   "actual_usd": 48000000.0,
+   "variance_usd": 0.0,
+   "variance_pct": 0.0,
+   "comparable_line_years": 15,
+   "years_present": 15
+  }
+ },
+ "consistent_under_lines": [
+  {
+   "line_key": "35131|80|80111000|406430",
+   "label": "MNPS General Purpose / MNPS / TN MNPS Basic Educ. Program",
+   "comparable_years": 15,
+   "years_over": 1,
+   "years_under": 13,
+   "years_exact": 1,
+   "mean_abs_var_pct": 7.85,
+   "median_abs_var_pct": 1.58,
+   "budgeted_usd": 3905964093.0,
+   "actual_usd": 3578921679.1400003,
+   "variance_usd": -327042413.85999966,
+   "variance_pct": -8.37,
+   "comparable_line_years": 15
+  },
+  {
+   "line_key": "10101|1|1101499|401201",
+   "label": "GSD General / Administrative / Delinqnt RealPrpTaxSold-cur yr",
+   "comparable_years": 12,
+   "years_over": 2,
+   "years_under": 10,
+   "years_exact": 0,
+   "mean_abs_var_pct": 20.2,
+   "median_abs_var_pct": 12.0,
+   "budgeted_usd": 125649519.0,
+   "actual_usd": 106346685.51999998,
+   "variance_usd": -19302833.48000002,
+   "variance_pct": -15.36,
+   "comparable_line_years": 12
+  },
+  {
+   "line_key": "10101|40|40150610|407803",
+   "label": "GSD General / Parks / Athletic Fees",
+   "comparable_years": 16,
+   "years_over": 2,
+   "years_under": 14,
+   "years_exact": 0,
+   "mean_abs_var_pct": 15.09,
+   "median_abs_var_pct": 15.45,
+   "budgeted_usd": 27145078.0,
+   "actual_usd": 24656377.799999997,
+   "variance_usd": -2488700.200000003,
+   "variance_pct": -9.17,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "10101|40|40106240|407807",
+   "label": "GSD General / Parks / Workshop/Seminar Fees",
+   "comparable_years": 12,
+   "years_over": 1,
+   "years_under": 11,
+   "years_exact": 0,
+   "mean_abs_var_pct": 33.17,
+   "median_abs_var_pct": 33.84,
+   "budgeted_usd": 5525200.0,
+   "actual_usd": 3822565.9699999997,
+   "variance_usd": -1702634.0300000003,
+   "variance_pct": -30.82,
+   "comparable_line_years": 12
+  },
+  {
+   "line_key": "10101|10|10103210|407778",
+   "label": "GSD General / General Services / Gen Services Support",
+   "comparable_years": 11,
+   "years_over": 2,
+   "years_under": 9,
+   "years_exact": 0,
+   "mean_abs_var_pct": 25.06,
+   "median_abs_var_pct": 3.13,
+   "budgeted_usd": 2422400.0,
+   "actual_usd": 1033675.29,
+   "variance_usd": -1388724.71,
+   "variance_pct": -57.33,
+   "comparable_line_years": 11
+  },
+  {
+   "line_key": "10101|40|40150310|407803",
+   "label": "GSD General / Parks / Athletic Fees",
+   "comparable_years": 16,
+   "years_over": 2,
+   "years_under": 14,
+   "years_exact": 0,
+   "mean_abs_var_pct": 12.98,
+   "median_abs_var_pct": 12.11,
+   "budgeted_usd": 13011311.0,
+   "actual_usd": 11773763.08,
+   "variance_usd": -1237547.92,
+   "variance_pct": -9.51,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "18301|1|1191499|408703",
+   "label": "USD General / Administrative / Subrogation Recovery",
+   "comparable_years": 11,
+   "years_over": 0,
+   "years_under": 11,
+   "years_exact": 0,
+   "mean_abs_var_pct": 100.0,
+   "median_abs_var_pct": 100.0,
+   "budgeted_usd": 1100000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -1100000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 11
+  },
+  {
+   "line_key": "10101|1|1101499|408703",
+   "label": "GSD General / Administrative / Subrogation Recovery",
+   "comparable_years": 12,
+   "years_over": 1,
+   "years_under": 11,
+   "years_exact": 0,
+   "mean_abs_var_pct": 91.44,
+   "median_abs_var_pct": 100.0,
+   "budgeted_usd": 1102834.0,
+   "actual_usd": 5600.6,
+   "variance_usd": -1097233.4,
+   "variance_pct": -99.49,
+   "comparable_line_years": 12
+  },
+  {
+   "line_key": "10101|32|32115510|406415",
+   "label": "GSD General / Fire / TN Cost Reimbursement",
+   "comparable_years": 16,
+   "years_over": 1,
+   "years_under": 14,
+   "years_exact": 1,
+   "mean_abs_var_pct": 32.16,
+   "median_abs_var_pct": 28.1,
+   "budgeted_usd": 2068600.0,
+   "actual_usd": 1170200.0,
+   "variance_usd": -898400.0,
+   "variance_pct": -43.43,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "35131|80|80111000|409518",
+   "label": "MNPS General Purpose / MNPS / Other",
+   "comparable_years": 11,
+   "years_over": 2,
+   "years_under": 9,
+   "years_exact": 0,
+   "mean_abs_var_pct": 395.72,
+   "median_abs_var_pct": 100.0,
+   "budgeted_usd": 1075000.0,
+   "actual_usd": 189852.16000000003,
+   "variance_usd": -885147.84,
+   "variance_pct": -82.34,
+   "comparable_line_years": 11
+  },
+  {
+   "line_key": "10101|31|31121252|406415",
+   "label": "GSD General / Police / TN Cost Reimbursement",
+   "comparable_years": 16,
+   "years_over": 1,
+   "years_under": 14,
+   "years_exact": 1,
+   "mean_abs_var_pct": 7.6,
+   "median_abs_var_pct": 7.51,
+   "budgeted_usd": 14738000.0,
+   "actual_usd": 13944200.0,
+   "variance_usd": -793800.0,
+   "variance_pct": -5.39,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "10101|38|38151222|407783",
+   "label": "GSD General / Health / Impound/Boarding Fees",
+   "comparable_years": 16,
+   "years_over": 2,
+   "years_under": 14,
+   "years_exact": 0,
+   "mean_abs_var_pct": 47.36,
+   "median_abs_var_pct": 47.25,
+   "budgeted_usd": 1763069.0,
+   "actual_usd": 1100307.06,
+   "variance_usd": -662761.94,
+   "variance_pct": -37.59,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "10101|30|30122310|406412",
+   "label": "GSD General / Sheriff / Jail Inmate Reimbursment",
+   "comparable_years": 11,
+   "years_over": 2,
+   "years_under": 8,
+   "years_exact": 1,
+   "mean_abs_var_pct": 57.13,
+   "median_abs_var_pct": 49.9,
+   "budgeted_usd": 2472867.0,
+   "actual_usd": 1908165.43,
+   "variance_usd": -564701.5700000001,
+   "variance_pct": -22.84,
+   "comparable_line_years": 11
+  },
+  {
+   "line_key": "10101|38|38151032|407731",
+   "label": "GSD General / Health / Primary Clinic Fee Individua",
+   "comparable_years": 16,
+   "years_over": 2,
+   "years_under": 14,
+   "years_exact": 0,
+   "mean_abs_var_pct": 26.68,
+   "median_abs_var_pct": 23.79,
+   "budgeted_usd": 1128201.0,
+   "actual_usd": 775650.96,
+   "variance_usd": -352550.04000000004,
+   "variance_pct": -31.25,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "10101|1|1101499|401334",
+   "label": "GSD General / Administrative / PU - C&M Tax Lit Prior",
+   "comparable_years": 10,
+   "years_over": 1,
+   "years_under": 9,
+   "years_exact": 0,
+   "mean_abs_var_pct": 220.46,
+   "median_abs_var_pct": 93.05,
+   "budgeted_usd": 455100.0,
+   "actual_usd": 130440.04000000001,
+   "variance_usd": -324659.95999999996,
+   "variance_pct": -71.34,
+   "comparable_line_years": 10
+  }
+ ],
+ "consistent_over_lines": [
+  {
+   "line_key": "10101|18|18101000|407300",
+   "label": "GSD General / County Clerk / Elctd Officls-Comm & Fees",
+   "comparable_years": 16,
+   "years_over": 15,
+   "years_under": 1,
+   "years_exact": 0,
+   "mean_abs_var_pct": 26.63,
+   "median_abs_var_pct": 24.35,
+   "budgeted_usd": 109416210.0,
+   "actual_usd": 135525457.91,
+   "variance_usd": 26109247.909999996,
+   "variance_pct": 23.86,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "10101|42|42141310|403320",
+   "label": "GSD General / Nashville Department of Transportation / Temp Street Close Permit",
+   "comparable_years": 16,
+   "years_over": 13,
+   "years_under": 2,
+   "years_exact": 1,
+   "mean_abs_var_pct": 55.98,
+   "median_abs_var_pct": 52.75,
+   "budgeted_usd": 28896966.0,
+   "actual_usd": 37179454.75,
+   "variance_usd": 8282488.75,
+   "variance_pct": 28.66,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "10101|33|33120310|403310",
+   "label": "GSD General / Codes Administration / Gas Code Permit",
+   "comparable_years": 16,
+   "years_over": 14,
+   "years_under": 2,
+   "years_exact": 0,
+   "mean_abs_var_pct": 27.53,
+   "median_abs_var_pct": 18.25,
+   "budgeted_usd": 26993240.0,
+   "actual_usd": 32350024.61,
+   "variance_usd": 5356784.609999999,
+   "variance_pct": 19.84,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "10101|1|1101499|431103",
+   "label": "GSD General / Administrative / Transfer Dept Indirect Admin",
+   "comparable_years": 15,
+   "years_over": 14,
+   "years_under": 1,
+   "years_exact": 0,
+   "mean_abs_var_pct": 224.33,
+   "median_abs_var_pct": 184.21,
+   "budgeted_usd": 2650781.0,
+   "actual_usd": 5195361.83,
+   "variance_usd": 2544580.83,
+   "variance_pct": 95.99,
+   "comparable_line_years": 15
+  },
+  {
+   "line_key": "10101|32|32115410|407777",
+   "label": "GSD General / Fire / ACSI EMS EMSM Collections",
+   "comparable_years": 10,
+   "years_over": 9,
+   "years_under": 1,
+   "years_exact": 0,
+   "mean_abs_var_pct": 123.74,
+   "median_abs_var_pct": 123.36,
+   "budgeted_usd": 2508400.0,
+   "actual_usd": 4697894.55,
+   "variance_usd": 2189494.55,
+   "variance_pct": 87.29,
+   "comparable_line_years": 10
+  },
+  {
+   "line_key": "10101|33|33120310|403333",
+   "label": "GSD General / Codes Administration / Short-term Rental Permit",
+   "comparable_years": 10,
+   "years_over": 10,
+   "years_under": 0,
+   "years_exact": 0,
+   "mean_abs_var_pct": 68.05,
+   "median_abs_var_pct": 23.94,
+   "budgeted_usd": 10792400.0,
+   "actual_usd": 12757379.82,
+   "variance_usd": 1964979.8200000003,
+   "variance_pct": 18.21,
+   "comparable_line_years": 10
+  },
+  {
+   "line_key": "10101|30|30125210|407793",
+   "label": "GSD General / Sheriff / Out of County Processing Fee",
+   "comparable_years": 16,
+   "years_over": 14,
+   "years_under": 2,
+   "years_exact": 0,
+   "mean_abs_var_pct": 28.27,
+   "median_abs_var_pct": 22.82,
+   "budgeted_usd": 7449620.0,
+   "actual_usd": 9370523.2,
+   "variance_usd": 1920903.1999999993,
+   "variance_pct": 25.79,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "10101|40|40104415|407910",
+   "label": "GSD General / Parks / Staff Services",
+   "comparable_years": 12,
+   "years_over": 10,
+   "years_under": 2,
+   "years_exact": 0,
+   "mean_abs_var_pct": 46.57,
+   "median_abs_var_pct": 52.85,
+   "budgeted_usd": 6653000.0,
+   "actual_usd": 8425636.300000003,
+   "variance_usd": 1772636.3000000026,
+   "variance_pct": 26.64,
+   "comparable_line_years": 12
+  },
+  {
+   "line_key": "10101|38|38151111|406411",
+   "label": "GSD General / Health / Post Mortum Reimbursement",
+   "comparable_years": 16,
+   "years_over": 13,
+   "years_under": 2,
+   "years_exact": 1,
+   "mean_abs_var_pct": 42.47,
+   "median_abs_var_pct": 50.83,
+   "budgeted_usd": 2656935.0,
+   "actual_usd": 3885633.91,
+   "variance_usd": 1228698.9100000001,
+   "variance_pct": 46.24,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "10101|38|38151203|403315",
+   "label": "GSD General / Health / Air Pollution Permit",
+   "comparable_years": 16,
+   "years_over": 14,
+   "years_under": 2,
+   "years_exact": 0,
+   "mean_abs_var_pct": 19.96,
+   "median_abs_var_pct": 14.65,
+   "budgeted_usd": 2110787.0,
+   "actual_usd": 2552384.84,
+   "variance_usd": 441597.83999999985,
+   "variance_pct": 20.92,
+   "comparable_line_years": 16
+  },
+  {
+   "line_key": "10101|10|10103220|407778",
+   "label": "GSD General / General Services / Gen Services Support",
+   "comparable_years": 10,
+   "years_over": 8,
+   "years_under": 2,
+   "years_exact": 0,
+   "mean_abs_var_pct": 18.79,
+   "median_abs_var_pct": 1.69,
+   "budgeted_usd": 4795800.0,
+   "actual_usd": 5142351.58,
+   "variance_usd": 346551.5800000001,
+   "variance_pct": 7.23,
+   "comparable_line_years": 10
+  },
+  {
+   "line_key": "10101|42|42145230|403125",
+   "label": "GSD General / Nashville Department of Transportation / Other PVH Company Certificates",
+   "comparable_years": 13,
+   "years_over": 11,
+   "years_under": 2,
+   "years_exact": 0,
+   "mean_abs_var_pct": 93.03,
+   "median_abs_var_pct": 65.92,
+   "budgeted_usd": 383800.0,
+   "actual_usd": 670290.0,
+   "variance_usd": 286490.0,
+   "variance_pct": 74.65,
+   "comparable_line_years": 13
+  },
+  {
+   "line_key": "35131|80|80111000|403101",
+   "label": "MNPS General Purpose / MNPS / Marriage License",
+   "comparable_years": 15,
+   "years_over": 14,
+   "years_under": 1,
+   "years_exact": 0,
+   "mean_abs_var_pct": 24.19,
+   "median_abs_var_pct": 21.97,
+   "budgeted_usd": 908264.0,
+   "actual_usd": 1128003.68,
+   "variance_usd": 219739.67999999993,
+   "variance_pct": 24.19,
+   "comparable_line_years": 15
+  },
+  {
+   "line_key": "10101|42|42145230|403325",
+   "label": "GSD General / Nashville Department of Transportation / Other PVH Driver Permit",
+   "comparable_years": 13,
+   "years_over": 11,
+   "years_under": 2,
+   "years_exact": 0,
+   "mean_abs_var_pct": 113.06,
+   "median_abs_var_pct": 114.43,
+   "budgeted_usd": 217800.0,
+   "actual_usd": 399560.3,
+   "variance_usd": 181760.3,
+   "variance_pct": 83.45,
+   "comparable_line_years": 13
+  },
+  {
+   "line_key": "10101|42|42141420|407764",
+   "label": "GSD General / Nashville Department of Transportation / Loading Zone Permits",
+   "comparable_years": 14,
+   "years_over": 11,
+   "years_under": 2,
+   "years_exact": 1,
+   "mean_abs_var_pct": 192.68,
+   "median_abs_var_pct": 116.81,
+   "budgeted_usd": 154500.0,
+   "actual_usd": 333322.0,
+   "variance_usd": 178822.0,
+   "variance_pct": 115.74,
+   "comparable_line_years": 14
+  }
+ ],
+ "largest_abs_variance_lines_recent": [
+  {
+   "budgeted_usd": 280000000.0,
+   "actual_usd": 0.0,
+   "variance_usd": -280000000.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 1,
+   "line_key": "35131|80|80111000|406430",
+   "label": "MNPS General Purpose / MNPS / TN MNPS Basic Educ. Program"
+  },
+  {
+   "budgeted_usd": 787118000.0,
+   "actual_usd": 754504200.44,
+   "variance_usd": -32613799.559999943,
+   "variance_pct": -4.14,
+   "comparable_line_years": 2,
+   "line_key": "35131|80|80111000|402000",
+   "label": "MNPS General Purpose / MNPS / Local Option Sales Tax"
+  },
+  {
+   "budgeted_usd": 529418700.0,
+   "actual_usd": 497913848.57,
+   "variance_usd": -31504851.430000007,
+   "variance_pct": -5.95,
+   "comparable_line_years": 2,
+   "line_key": "10101|1|1101499|402000",
+   "label": "GSD General / Administrative / Local Option Sales Tax"
+  },
+  {
+   "budgeted_usd": 1205022700.0,
+   "actual_usd": 1175303498.8899999,
+   "variance_usd": -29719201.110000134,
+   "variance_pct": -2.47,
+   "comparable_line_years": 2,
+   "line_key": "10101|1|1101499|401110",
+   "label": "GSD General / Administrative / Real Prop-current"
+  },
+  {
+   "budgeted_usd": 920497900.0,
+   "actual_usd": 891605988.6700001,
+   "variance_usd": -28891911.329999924,
+   "variance_pct": -3.14,
+   "comparable_line_years": 2,
+   "line_key": "35131|80|80111000|401110",
+   "label": "MNPS General Purpose / MNPS / Real Prop-current"
+  },
+  {
+   "budgeted_usd": 135050700.0,
+   "actual_usd": 148736683.5,
+   "variance_usd": 13685983.5,
+   "variance_pct": 10.13,
+   "comparable_line_years": 2,
+   "line_key": "10101|1|1101499|401610",
+   "label": "GSD General / Administrative / In Lieu-current"
+  },
+  {
+   "budgeted_usd": 35100000.0,
+   "actual_usd": 48557207.81999999,
+   "variance_usd": 13457207.819999993,
+   "variance_pct": 38.34,
+   "comparable_line_years": 2,
+   "line_key": "10101|30|30122130|406412",
+   "label": "GSD General / Sheriff / Jail Inmate Reimbursment"
+  },
+  {
+   "budgeted_usd": 243524700.0,
+   "actual_usd": 234968435.95,
+   "variance_usd": -8556264.050000012,
+   "variance_pct": -3.51,
+   "comparable_line_years": 2,
+   "line_key": "18301|1|1191499|401110",
+   "label": "USD General / Administrative / Real Prop-current"
+  },
+  {
+   "budgeted_usd": 3228500.0,
+   "actual_usd": 11769244.0,
+   "variance_usd": 8540744.0,
+   "variance_pct": 264.54,
+   "comparable_line_years": 1,
+   "line_key": "20115|90|90109115|402000",
+   "label": "GSD Debt Service / Debt Service / Local Option Sales Tax"
+  },
+  {
+   "budgeted_usd": 7342700.0,
+   "actual_usd": 0.0,
+   "variance_usd": -7342700.0,
+   "variance_pct": -100.0,
+   "comparable_line_years": 2,
+   "line_key": "10101|1|1101613|406415",
+   "label": "GSD General / Administrative / TN Cost Reimbursement"
+  },
+  {
+   "budgeted_usd": 15201900.0,
+   "actual_usd": 8166027.26,
+   "variance_usd": -7035872.74,
+   "variance_pct": -46.28,
+   "comparable_line_years": 2,
+   "line_key": "10101|1|1101499|401212",
+   "label": "GSD General / Administrative / Real-Collectn-pre"
+  },
+  {
+   "budgeted_usd": 36000000.0,
+   "actual_usd": 30094226.869999997,
+   "variance_usd": -5905773.130000003,
+   "variance_pct": -16.4,
+   "comparable_line_years": 2,
+   "line_key": "10101|33|33120310|403305",
+   "label": "GSD General / Codes Administration / Building Permit"
+  },
+  {
+   "budgeted_usd": 12217800.0,
+   "actual_usd": 6315523.88,
+   "variance_usd": -5902276.12,
+   "variance_pct": -48.31,
+   "comparable_line_years": 2,
+   "line_key": "35131|80|80111000|401212",
+   "label": "MNPS General Purpose / MNPS / Real-Collectn-pre"
+  },
+  {
+   "budgeted_usd": 431882900.0,
+   "actual_usd": 426020270.34000003,
+   "variance_usd": -5862629.659999967,
+   "variance_pct": -1.36,
+   "comparable_line_years": 2,
+   "line_key": "20115|90|90109115|401110",
+   "label": "GSD Debt Service / Debt Service / Real Prop-current"
+  },
+  {
+   "budgeted_usd": 33118800.0,
+   "actual_usd": 27522246.990000002,
+   "variance_usd": -5596553.009999998,
+   "variance_pct": -16.9,
+   "comparable_line_years": 2,
+   "line_key": "18301|1|1191499|401610",
+   "label": "USD General / Administrative / In Lieu-current"
+  }
+ ],
+ "lines_with_5plus_comparable_years": 474,
+ "recording_artifacts_by_year": {
+  "2010": {
+   "comparable": 519,
+   "within_0_01pct": 467,
+   "within_0_01pct_share": 89.98,
+   "unbudgeted_actual_usd": 0.09,
+   "unbudgeted_actual_lines": 1
+  },
+  "2011": {
+   "comparable": 425,
+   "within_0_01pct": 17,
+   "within_0_01pct_share": 4.0,
+   "unbudgeted_actual_usd": 351248475.66,
+   "unbudgeted_actual_lines": 104
+  },
+  "2012": {
+   "comparable": 397,
+   "within_0_01pct": 17,
+   "within_0_01pct_share": 4.28,
+   "unbudgeted_actual_usd": 403643995.77,
+   "unbudgeted_actual_lines": 131
+  },
+  "2013": {
+   "comparable": 401,
+   "within_0_01pct": 21,
+   "within_0_01pct_share": 5.24,
+   "unbudgeted_actual_usd": 455319823.03,
+   "unbudgeted_actual_lines": 122
+  },
+  "2014": {
+   "comparable": 394,
+   "within_0_01pct": 19,
+   "within_0_01pct_share": 4.82,
+   "unbudgeted_actual_usd": 13203570.12,
+   "unbudgeted_actual_lines": 150
+  },
+  "2015": {
+   "comparable": 385,
+   "within_0_01pct": 22,
+   "within_0_01pct_share": 5.71,
+   "unbudgeted_actual_usd": 203327928.8399999,
+   "unbudgeted_actual_lines": 175
+  },
+  "2016": {
+   "comparable": 383,
+   "within_0_01pct": 15,
+   "within_0_01pct_share": 3.92,
+   "unbudgeted_actual_usd": 426666699.91,
+   "unbudgeted_actual_lines": 143
+  },
+  "2017": {
+   "comparable": 382,
+   "within_0_01pct": 17,
+   "within_0_01pct_share": 4.45,
+   "unbudgeted_actual_usd": 14777892.03,
+   "unbudgeted_actual_lines": 133
+  },
+  "2018": {
+   "comparable": 376,
+   "within_0_01pct": 17,
+   "within_0_01pct_share": 4.52,
+   "unbudgeted_actual_usd": 16930642.19,
+   "unbudgeted_actual_lines": 136
+  },
+  "2019": {
+   "comparable": 411,
+   "within_0_01pct": 15,
+   "within_0_01pct_share": 3.65,
+   "unbudgeted_actual_usd": 12380895.48,
+   "unbudgeted_actual_lines": 89
+  },
+  "2020": {
+   "comparable": 412,
+   "within_0_01pct": 14,
+   "within_0_01pct_share": 3.4,
+   "unbudgeted_actual_usd": 32703225.5,
+   "unbudgeted_actual_lines": 108
+  },
+  "2021": {
+   "comparable": 407,
+   "within_0_01pct": 14,
+   "within_0_01pct_share": 3.44,
+   "unbudgeted_actual_usd": 677049224.98,
+   "unbudgeted_actual_lines": 97
+  },
+  "2022": {
+   "comparable": 361,
+   "within_0_01pct": 16,
+   "within_0_01pct_share": 4.43,
+   "unbudgeted_actual_usd": 63079725.98,
+   "unbudgeted_actual_lines": 128
+  },
+  "2023": {
+   "comparable": 356,
+   "within_0_01pct": 15,
+   "within_0_01pct_share": 4.21,
+   "unbudgeted_actual_usd": 119820871.85,
+   "unbudgeted_actual_lines": 138
+  },
+  "2024": {
+   "comparable": 361,
+   "within_0_01pct": 13,
+   "within_0_01pct_share": 3.6,
+   "unbudgeted_actual_usd": 428898001.98999995,
+   "unbudgeted_actual_lines": 123
+  },
+  "2025": {
+   "comparable": 367,
+   "within_0_01pct": 11,
+   "within_0_01pct_share": 3.0,
+   "unbudgeted_actual_usd": 167817527.21000004,
+   "unbudgeted_actual_lines": 116
+  }
+ },
+ "bep_tisa_pair": {
+  "2023": {
+   "bep": {
+    "budgeted_usd": 257743000.0,
+    "actual_usd": 253677540.55
+   },
+   "tisa": {
+    "budgeted_usd": 0.0,
+    "actual_usd": 0.0
+   },
+   "combined_budgeted_usd": 257743000.0,
+   "combined_actual_usd": 253677540.55
+  },
+  "2024": {
+   "bep": {
+    "budgeted_usd": 280000000.0,
+    "actual_usd": 0.0
+   },
+   "tisa": {
+    "budgeted_usd": 0.0,
+    "actual_usd": 286521714.05
+   },
+   "combined_budgeted_usd": 280000000.0,
+   "combined_actual_usd": 286521714.05
+  },
+  "2025": {
+   "bep": {
+    "budgeted_usd": 0.0,
+    "actual_usd": 0.0
+   },
+   "tisa": {
+    "budgeted_usd": 280000000.0,
+    "actual_usd": 277739472.26
+   },
+   "combined_budgeted_usd": 280000000.0,
+   "combined_actual_usd": 277739472.26
+  }
+ },
+ "fy2024_pair_combined_sensitivity": {
+  "budgeted_usd": 3293193500.0,
+  "actual_usd": 3219708771.4900002,
+  "variance_usd": -73484728.50999975,
+  "variance_pct": -2.23,
+  "note": "derived sensitivity: FY2024 comparable totals plus the MNPS TISA line's recorded FY2024 actual ($286,521,700 approx., printed exactly in stats), which the comparable rule excludes because that line records no FY2024 budget; the BEP line's $280,000,000 FY2024 budget with $0 recorded actual stays in."
+ },
+ "group_counts": {
+  "funds_total": 6,
+  "departments_total": 38,
+  "accounts_total": 323,
+  "note": "Group tables are dollar aggregates over comparable line-years, not case counts; any group built from fewer than 30 comparable line-years is flagged in its entry."
+ },
+ "human_scale_derived": {
+  "fy2025_variance_usd": -79011227.03000021,
+  "fy2025_variance_per_day_usd": -216469.12,
+  "fy2025_budgeted_per_day_usd": 8959204.38,
+  "note": "derived: fiscal-year total divided by 365 days"
+ }
+}
